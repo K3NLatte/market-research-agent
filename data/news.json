@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-16T01:46:33.885272+00:00",
+  "generated_at": "2026-12-16T16:31:32.986385+00:00",
   "count": 40,
   "articles": [
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "raw_summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+      "source": "Krebs on Security",
+      "published": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "summary": "AI Attack Tools are Making Margin Calls on Tech Debt\nThe recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to"
+    },
     {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
@@ -35,132 +43,148 @@
       "summary": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud\nThe chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation fo"
     },
     {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "raw_summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
-      "source": "Krebs on Security",
-      "published": "Wed, 18 Nov 2026 02:52:04 +0000",
-      "summary": "Attackers Used Optimizely to A/B Test Malware on Top Websites\nAt least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences a"
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "raw_summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\n\nThe malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "raw_summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nWhether the attacker obtained any secret is unresolved. No tampered software release has turned",
       "source": "The Hacker News",
-      "published": "Tue, 15 Dec 2026 21:52:43 +0530",
-      "summary": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs\nCybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\n\nThe malicious commits made to the repository \"plan"
+      "published": "Wed, 16 Dec 2026 18:24:08 +0530",
+      "summary": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key\nAn attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the "
     },
     {
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "raw_summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.\n\nThose keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
+      "title": "Rebuild the planet",
+      "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "raw_summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEvery single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
       "source": "The Hacker News",
-      "published": "Tue, 15 Dec 2026 21:40:25 +0530",
-      "summary": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC\nSignatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.\n\nThose keys he"
+      "published": "Wed, 16 Dec 2026 17:16:04 +0530",
+      "summary": "Rebuild the planet\nFor the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEvery single person and company I’ve talked to with frontier access is staring at a"
     },
     {
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "raw_summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "raw_summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.\n\n\"This release addresses the security issue CVE-2026-151084, a vulnerability",
       "source": "The Hacker News",
-      "published": "Tue, 15 Dec 2026 19:57:17 +0530",
-      "summary": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses\nApple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped H"
+      "published": "Wed, 16 Dec 2026 16:54:34 +0530",
+      "summary": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images\nGitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe"
     },
     {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "raw_summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload?\n\nANY.RUN’s 2026 Threat",
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "raw_summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.\n\n\"SAP NetWeaver AS ABAP and ABAP",
       "source": "The Hacker News",
-      "published": "Tue, 15 Dec 2026 18:10:00 +0530",
-      "summary": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027\nBy Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what h"
+      "published": "Wed, 16 Dec 2026 15:54:02 +0530",
+      "summary": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts\nThreat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2026-120017 (CVSS score: 1"
     },
     {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "raw_summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance.\n\nSuccessful exploitation of the flaw",
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "raw_summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.\n\nAccording to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
       "source": "The Hacker News",
-      "published": "Tue, 15 Dec 2026 18:05:00 +0530",
-      "summary": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack\nAn agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-"
+      "published": "Wed, 16 Dec 2026 12:44:09 +0530",
+      "summary": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data\nA newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to ren"
     },
     {
-      "title": "A Word on Generative AI",
-      "link": "https://lowendmac.com/2026/a-word-on-generative-ai/",
-      "raw_summary": "<p>Article URL: <a href=\"https://lowendmac.com/2026/a-word-on-generative-ai/\">https://lowendmac.com/2026/a-word-on-generative-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913309\">https://news.ycombinator.com/item?id=50913309</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+      "title": "Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "raw_summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50921547\">https://news.ycombinator.com/item?id=50921547</a></p>\n<p>Points: 61</p>\n<p># Comments: 13</p>",
       "source": "Hacker News: Front Page",
-      "published": "Wed, 16 Dec 2026 01:04:42 +0000",
-      "summary": "A Word on Generative AI\n<p>Article URL: <a href=\"https://lowendmac.com/2026/a-word-on-generative-ai/\">https://lowendmac.com/2026/a-word-on-generative-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913309\">https://news.ycombinator.com/item?id=50913309</a></p>\n<p>Points: "
+      "published": "Wed, 16 Dec 2026 16:03:28 +0000",
+      "summary": "Gemini Titanium\n<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</a></p>\n<p>Comments URL: <a href=\""
     },
     {
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "raw_summary": "<p>Article URL: <a href=\"https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/\">https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913292\">https://news.ycombinator.com/item?id=50913292</a></p>\n<p>Points: 11</p>\n<p># Comments: 4</p>",
+      "title": "Israeli fire hits UN post in Syria, UN sources say two killed",
+      "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+      "raw_summary": "<p>Article URL: <a href=\"https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria\">https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50921537\">https://news.ycombinator.com/item?id=50921537</a></p>\n<p>Points: 11</p>\n<p># Comments: 1</p>",
       "source": "Hacker News: Front Page",
-      "published": "Wed, 16 Dec 2026 01:02:34 +0000",
-      "summary": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out\n<p>Article URL: <a href=\"https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/\">https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientist"
+      "published": "Wed, 16 Dec 2026 16:03:02 +0000",
+      "summary": "Israeli fire hits UN post in Syria, UN sources say two killed\n<p>Article URL: <a href=\"https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria\">https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-sou"
     },
     {
-      "title": "An Open Letter and Public Petition to the United States Congress",
-      "link": "https://openintelligence.foundation/protect-open-models/",
-      "raw_summary": "<p>Article URL: <a href=\"https://openintelligence.foundation/protect-open-models/\">https://openintelligence.foundation/protect-open-models/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913048\">https://news.ycombinator.com/item?id=50913048</a></p>\n<p>Points: 181</p>\n<p># Comments: 50</p>",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "raw_summary": "<p>Article URL: <a href=\"https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/\">https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50921426\">https://news.ycombinator.com/item?id=50921426</a></p>\n<p>Points: 57</p>\n<p># Comments: 2</p>",
       "source": "Hacker News: Front Page",
-      "published": "Wed, 16 Dec 2026 00:36:57 +0000",
-      "summary": "An Open Letter and Public Petition to the United States Congress\n<p>Article URL: <a href=\"https://openintelligence.foundation/protect-open-models/\">https://openintelligence.foundation/protect-open-models/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913048\">https://news.y"
+      "published": "Wed, 16 Dec 2026 15:54:59 +0000",
+      "summary": "Google to pay $1B, let schools opt out of AI mode in FTC settlement\n<p>Article URL: <a href=\"https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/\">https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-"
     },
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "raw_summary": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=1Lka-hNXP74\">https://www.youtube.com/watch?v=1Lka-hNXP74</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50912948\">https://news.ycombinator.com/item?id=50912948</a></p>\n<p>Points: 113</p>\n<p># Comments: 24</p>",
+      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+      "link": "https://github.com/saadkamal/opensky",
+      "raw_summary": "<p>Article URL: <a href=\"https://github.com/saadkamal/opensky\">https://github.com/saadkamal/opensky</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50920909\">https://news.ycombinator.com/item?id=50920909</a></p>\n<p>Points: 77</p>\n<p># Comments: 26</p>",
       "source": "Hacker News: Front Page",
-      "published": "Wed, 16 Dec 2026 00:26:59 +0000",
-      "summary": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]\n<p>Article URL: <a href=\"https://www.youtube.com/watch?v=1Lka-hNXP74\">https://www.youtube.com/watch?v=1Lka-hNXP74</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50912948\">https://news.yco"
+      "published": "Wed, 16 Dec 2026 15:19:06 +0000",
+      "summary": "Opensky – The best open-source alternative to OpenAI Skydive\n<p>Article URL: <a href=\"https://github.com/saadkamal/opensky\">https://github.com/saadkamal/opensky</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50920909\">https://news.ycombinator.com/item?id=50920909</a></p>\n<p>P"
     },
     {
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "raw_summary": "<p>Article URL: <a href=\"https://www.aeaweb.org/articles?id=10.1257/aer.20231366\">https://www.aeaweb.org/articles?id=10.1257/aer.20231366</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50912733\">https://news.ycombinator.com/item?id=50912733</a></p>\n<p>Points: 30</p>\n<p># Comments: 23</p>",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "raw_summary": "<p>Article URL: <a href=\"https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/\">https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50920167\">https://news.ycombinator.com/item?id=50920167</a></p>\n<p>Points: 138</p>\n<p># Comments: 42</p>",
       "source": "Hacker News: Front Page",
-      "published": "Wed, 16 Dec 2026 00:03:43 +0000",
-      "summary": "Hospital closures cut patient mortality by shifting patients to better hospitals\n<p>Article URL: <a href=\"https://www.aeaweb.org/articles?id=10.1257/aer.20231366\">https://www.aeaweb.org/articles?id=10.1257/aer.20231366</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50912733\">"
+      "published": "Wed, 16 Dec 2026 14:29:14 +0000",
+      "summary": "Micron and Apple expand partnership with American-made memory\n<p>Article URL: <a href=\"https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/\">https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/</a></p>\n"
     },
     {
-      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-      "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-      "raw_summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+      "title": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
+      "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "raw_summary": "That can fund a lot of nuclear weapons.",
       "source": "TechCrunch",
-      "published": "Wed, 16 Dec 2026 00:30:00 +0000",
-      "summary": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders\nThe venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million."
+      "published": "Wed, 16 Dec 2026 16:03:47 +0000",
+      "summary": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026\nThat can fund a lot of nuclear weapons."
     },
     {
-      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-      "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-      "raw_summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "raw_summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
       "source": "TechCrunch",
-      "published": "Wed, 16 Dec 2026 00:28:40 +0000",
-      "summary": "Cash cow? Halter’s smart collars now have it valued at $5.3B\nInvestors have fled agtech for years, but they're apparently still happy to bet on the cow."
+      "published": "Wed, 16 Dec 2026 15:54:58 +0000",
+      "summary": "Ramp’s valuation nearly doubles in six months with $3B raise\nRamp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
     },
     {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "raw_summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+      "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+      "raw_summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
       "source": "TechCrunch",
-      "published": "Tue, 15 Dec 2026 23:48:41 +0000",
-      "summary": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks\nThe insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+      "published": "Wed, 16 Dec 2026 15:43:42 +0000",
+      "summary": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer\nThe $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment."
     },
     {
-      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "raw_summary": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "raw_summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
       "source": "TechCrunch",
-      "published": "Tue, 15 Dec 2026 23:35:00 +0000",
-      "summary": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation\nGoodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+      "published": "Wed, 16 Dec 2026 15:34:04 +0000",
+      "summary": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement\nMeta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
     },
     {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "raw_summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "title": "Orange Collective has a new playbook for AI-native venture capital",
+      "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+      "raw_summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
       "source": "TechCrunch",
-      "published": "Tue, 15 Dec 2026 21:34:10 +0000",
-      "summary": "Nvidia is latest to challenge Jev with its first open weight decision model\nWhile much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+      "published": "Wed, 16 Dec 2026 15:15:05 +0000",
+      "summary": "Orange Collective has a new playbook for AI-native venture capital\nFocused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund."
+    },
+    {
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "raw_summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "source": "Ars Technica",
+      "published": "Wed, 16 Dec 2026 15:14:56 +0000",
+      "summary": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips\nUS president offered to export more semiconductors despite scrutiny over Nvidia scandal."
+    },
+    {
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "raw_summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "source": "Ars Technica",
+      "published": "Wed, 16 Dec 2026 14:43:16 +0000",
+      "summary": "Everyone's pivoting to military space—except this deep space startup\nCan one build a profitable space company whose primary purpose is space exploration?"
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "raw_summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "source": "Ars Technica",
+      "published": "Wed, 16 Dec 2026 12:15:53 +0000",
+      "summary": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.\nKansas man fighting Airbnb faces sanctions over his AI use."
     },
     {
       "title": "FDA approves unproven blood test for multiple cancers; experts wary",
@@ -179,148 +203,124 @@
       "summary": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge\nCases of the parasitic flies have tripled since the start of November."
     },
     {
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "raw_summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "source": "Ars Technica",
-      "published": "Tue, 15 Dec 2026 18:49:20 +0000",
-      "summary": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers\nThe Wikimedia Foundation must now pay more to operate 2,500 of its own servers."
-    },
-    {
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "raw_summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "source": "Ars Technica",
-      "published": "Tue, 15 Dec 2026 18:00:31 +0000",
-      "summary": "Google announces Lyria 4 music AI with more \"creative control\"\nThe DeepMind team believes Lyria 4 can be an element of your creative expression."
-    },
-    {
-      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-      "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-      "raw_summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-      "source": "Ars Technica",
-      "published": "Tue, 15 Dec 2026 17:39:31 +0000",
-      "summary": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling\nAG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\""
-    },
-    {
-      "title": "Every UK household to pay £150 levy to fund the BBC",
-      "link": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
-      "raw_summary": "Andy Burnham’s plan for broadcaster leaves him open to charge he is raising costs for some struggling with the cost of living",
+      "title": "Imperial Brands gets fresh £28.5bn takeover offer",
+      "link": "https://www.ft.com/content/2e267d3d-3db7-41cc-80b6-24e12e50a836?syn-25a6b1a6=1",
+      "raw_summary": "Altria and Japan Tobacco submit third bid for London-listed group",
       "source": "World",
-      "published": "Wed, 16 Dec 2026 00:18:37 GMT",
-      "summary": "Every UK household to pay £150 levy to fund the BBC\nAndy Burnham’s plan for broadcaster leaves him open to charge he is raising costs for some struggling with the cost of living"
+      "published": "Wed, 16 Dec 2026 16:20:05 GMT",
+      "summary": "Imperial Brands gets fresh £28.5bn takeover offer\nAltria and Japan Tobacco submit third bid for London-listed group"
     },
     {
-      "title": "Asia’s capex supercycle lives on",
-      "link": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
-      "raw_summary": "Even if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending",
+      "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
+      "link": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+      "raw_summary": "Figure of 3.6% for November comes ahead of Bank of England decision this week",
       "source": "World",
-      "published": "Wed, 16 Dec 2026 00:01:03 GMT",
-      "summary": "Asia’s capex supercycle lives on\nEven if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending"
+      "published": "Wed, 16 Dec 2026 16:19:10 GMT",
+      "summary": "Pound sinks after inflation data casts doubt on extent of rate rises\nFigure of 3.6% for November comes ahead of Bank of England decision this week"
     },
     {
-      "title": "Trump-Xi bonhomie conceals deep US-China tensions",
-      "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
-      "raw_summary": "Historic four meetings in 12 months produce plenty of pomp but little substance",
+      "title": "How Burnham’s £150 levy could leave the BBC richer but more divisive",
+      "link": "https://www.ft.com/content/e4715f80-4342-45b8-a383-0fe4e5ed00e0?syn-25a6b1a6=1",
+      "raw_summary": "‘National media licence’ is likely to increase the corporation’s overall income by hundreds of millions of pounds and secure its financial future",
       "source": "World",
-      "published": "Tue, 15 Dec 2026 23:49:03 GMT",
-      "summary": "Trump-Xi bonhomie conceals deep US-China tensions\nHistoric four meetings in 12 months produce plenty of pomp but little substance"
+      "published": "Wed, 16 Dec 2026 15:47:54 GMT",
+      "summary": "How Burnham’s £150 levy could leave the BBC richer but more divisive\n‘National media licence’ is likely to increase the corporation’s overall income by hundreds of millions of pounds and secure its financial future"
     },
     {
-      "title": "Border patrol agent charged with murder over Minneapolis shooting",
-      "link": "https://www.ft.com/content/601d7694-6e50-46d6-9169-c0555e30a5d2?syn-25a6b1a6=1",
-      "raw_summary": "State charges follow the killing of Alex Pretti during the immigration enforcement ‘surge’ earlier this year",
+      "title": "Where is France’s ‘Lisnardmania’ going to lead?",
+      "link": "https://www.ft.com/content/b853c508-895f-48eb-9dff-b79d9cacdfc4",
+      "raw_summary": "The free-market candidate in the presidential election could yet save the country from a far-right vs far-left run-off",
       "source": "World",
-      "published": "Tue, 15 Dec 2026 22:34:46 GMT",
-      "summary": "Border patrol agent charged with murder over Minneapolis shooting\nState charges follow the killing of Alex Pretti during the immigration enforcement ‘surge’ earlier this year"
+      "published": "Wed, 16 Dec 2026 15:27:22 GMT",
+      "summary": "Where is France’s ‘Lisnardmania’ going to lead?\nThe free-market candidate in the presidential election could yet save the country from a far-right vs far-left run-off"
     },
     {
-      "title": "UK regulator ditches £9.1bn car finance compensation scheme",
-      "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
-      "raw_summary": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
+      "title": "Far-right German regional premier moves to dismantle public broadcasters",
+      "link": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1",
+      "raw_summary": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
       "source": "World",
-      "published": "Tue, 15 Dec 2026 22:21:59 GMT",
-      "summary": "UK regulator ditches £9.1bn car finance compensation scheme\nFinancial Conduct Authority will no longer defend legal challenges to under-fire scheme"
+      "published": "Wed, 16 Dec 2026 15:15:22 GMT",
+      "summary": "Far-right German regional premier moves to dismantle public broadcasters\nAfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’"
     },
     {
-      "title": "India Tax Squeezes Traders in World’s Costliest Stock Futures Market",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/india-tax-squeezes-traders-in-world-s-costliest-stock-futures-market",
-      "raw_summary": "The allure of one of the world’s largest derivatives markets encouraged international market makers like Citadel Securities LLC and Optiver Holding BV as well as homegrown quants like Graviton Research Capital to expand in India over recent years.",
-      "source": "Bloomberg Markets",
-      "published": "Wed, 16 Dec 2026 01:30:00 GMT",
-      "summary": "India Tax Squeezes Traders in World’s Costliest Stock Futures Market\nThe allure of one of the world’s largest derivatives markets encouraged international market makers like Citadel Securities LLC and Optiver Holding BV as well as homegrown quants like Graviton Research Capital to expand in India ov"
-    },
-    {
-      "title": "Gold Steadies as Market Weighs Lower Oil and Sticky US Inflation",
+      "title": "Gold Slump Deepens as Dollar Climbs and US Rate Concerns Mount",
       "link": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
-      "raw_summary": "Gold steadied as a retreat in oil prices tempered concerns over further interest-rate hikes by the Federal Reserve fueled by persistently high inflation.",
+      "raw_summary": "Gold extended losses as the US dollar rallied and resilient American consumer spending reinforced expectations of further interest-rate hikes from the Federal Reserve.",
       "source": "Bloomberg Markets",
       "published": "Tue, 15 Dec 2026 23:44:58 GMT",
-      "summary": "Gold Steadies as Market Weighs Lower Oil and Sticky US Inflation\nGold steadied as a retreat in oil prices tempered concerns over further interest-rate hikes by the Federal Reserve fueled by persistently high inflation."
+      "summary": "Gold Slump Deepens as Dollar Climbs and US Rate Concerns Mount\nGold extended losses as the US dollar rallied and resilient American consumer spending reinforced expectations of further interest-rate hikes from the Federal Reserve."
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 16",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
-      "raw_summary": "Oil steadied near a four-month low on signs that Persian Gulf exports remain intact despite ongoing attacks on tankers.",
+      "title": "DOJ Ends Probe of Guggenheim, Mark Walter's Insurers",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-16/doj-ends-probe-of-guggenheim-mark-walter-s-insurers-video",
+      "raw_summary": "US prosecutors have alerted Guggenheim Partners and insurance companies controlled by sports mogul Mark Walter that they’re no longer facing investigations after months probing failures to disclose billions of dollars of affiliated loans. Alex Rajbhandari reports on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
       "source": "Bloomberg Markets",
-      "published": "Tue, 15 Dec 2026 23:01:19 GMT",
-      "summary": "Latest Oil Market News and Analysis for Dec. 16\nOil steadied near a four-month low on signs that Persian Gulf exports remain intact despite ongoing attacks on tankers."
+      "published": "Wed, 16 Dec 2026 16:20:39 GMT",
+      "summary": "DOJ Ends Probe of Guggenheim, Mark Walter's Insurers\nUS prosecutors have alerted Guggenheim Partners and insurance companies controlled by sports mogul Mark Walter that they’re no longer facing investigations after months probing failures to disclose billions of dollars of affiliated loans. Alex Raj"
     },
     {
-      "title": "Asian Stock Selloff Deepens on Rate, AI Worries: Markets Wrap",
+      "title": "Bond Traders Bet on December Rally Slashing 10-Year Yields",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-16/bond-traders-bet-on-dec-rally-slashing-10-year-yields-video",
+      "raw_summary": "Traders are ramping up bets that a year-end bond rally will take yields on 10-year Treasuries to levels last seen this summer, before they shot up above 5% on mounting inflation fears. \nA $16 million wager on Monday extended a surge of Treasury options buying over the past couple of weeks, with traders positioning for 10-year yields to slide below 4.7%, to levels last seen in August. \nSteven Major, Global Macro Advisor at Tradition Dubai, discusses recent market moves and whether the bond market’s favorite recession indicator is close to flashing a warning sign. (Source: Bloomberg)",
+      "source": "Bloomberg Markets",
+      "published": "Wed, 16 Dec 2026 16:17:44 GMT",
+      "summary": "Bond Traders Bet on December Rally Slashing 10-Year Yields\nTraders are ramping up bets that a year-end bond rally will take yields on 10-year Treasuries to levels last seen this summer, before they shot up above 5% on mounting inflation fears. \nA $16 million wager on Monday extended a surge of Treas"
+    },
+    {
+      "title": "US Stocks Waver as Recovery Looks Tentative: Markets Wrap",
       "link": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-      "raw_summary": "A selloff in Asian stocks deepened as prospects of further Federal Reserve interest-rate hikes added to concerns over the rising cost of building data centers to power the artificial-intelligence boom. Oil traded near a four-month low.",
+      "raw_summary": "US stocks pared earlier gains, with concerns about AI spending and Federal Reserve interest-rate hikes still weighing on investors.",
       "source": "Bloomberg Markets",
       "published": "Tue, 15 Dec 2026 22:06:31 GMT",
-      "summary": "Asian Stock Selloff Deepens on Rate, AI Worries: Markets Wrap\nA selloff in Asian stocks deepened as prospects of further Federal Reserve interest-rate hikes added to concerns over the rising cost of building data centers to power the artificial-intelligence boom. Oil traded near a four-month low."
+      "summary": "US Stocks Waver as Recovery Looks Tentative: Markets Wrap\nUS stocks pared earlier gains, with concerns about AI spending and Federal Reserve interest-rate hikes still weighing on investors."
     },
     {
-      "title": "Millennium to Add New Team in Physical Energy Trading Push",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-15/millennium-to-establish-new-team-in-physical-energy-trading-push",
-      "raw_summary": "Izzy Englander’s Millennium Management plans to expand in the world of physical energy trading, joining rivals in making a push beyond derivatives into lucrative, volatile and relatively less liquid corners of global markets.",
+      "title": "Texas Approves Chevron Power Plant for Microsoft Data Center",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/texas-approves-chevron-power-plant-for-microsoft-data-center",
+      "raw_summary": "Chevron Corp. and joint-venture partner Joulent LLC won approval from Texas regulators for a massive power plant in the Permian Basin, the latest step toward building a large Microsoft Corp. data center in America’s most prolific oil and gas field.",
       "source": "Bloomberg Markets",
-      "published": "Tue, 15 Dec 2026 21:11:46 GMT",
-      "summary": "Millennium to Add New Team in Physical Energy Trading Push\nIzzy Englander’s Millennium Management plans to expand in the world of physical energy trading, joining rivals in making a push beyond derivatives into lucrative, volatile and relatively less liquid corners of global markets."
+      "published": "Wed, 16 Dec 2026 16:05:49 GMT",
+      "summary": "Texas Approves Chevron Power Plant for Microsoft Data Center\nChevron Corp. and joint-venture partner Joulent LLC won approval from Texas regulators for a massive power plant in the Permian Basin, the latest step toward building a large Microsoft Corp. data center in America’s most prolific oil and g"
     },
     {
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
+      "link": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Tue, 15 Dec 2026 21:19:08 +0000",
-      "summary": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action\n"
+      "published": "Wed, 16 Dec 2026 16:01:47 +0000",
+      "summary": "2026 in review: War in Iran, AI euphoria, and crypto capitulation\n"
     },
     {
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+      "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Tue, 15 Dec 2026 17:43:48 +0000",
-      "summary": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization\n"
+      "published": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "summary": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%\n"
     },
     {
-      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
+      "title": "Bitcoin's obituaries are back, and that's a good thing",
+      "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Tue, 15 Dec 2026 17:35:46 +0000",
-      "summary": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty\n"
+      "published": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "summary": "Bitcoin's obituaries are back, and that's a good thing\n"
     },
     {
-      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-      "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
+      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
+      "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Tue, 15 Dec 2026 17:03:53 +0000",
-      "summary": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product\n"
+      "published": "Wed, 16 Dec 2026 13:13:29 +0000",
+      "summary": "Turkey makes first known arrests over promotion of crypto prediction markets\n"
     },
     {
-      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
-      "link": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+      "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Tue, 15 Dec 2026 14:55:50 +0000",
-      "summary": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'\n"
+      "published": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "summary": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base\n"
     }
   ]
 }
