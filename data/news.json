@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:49:16.317656+00:00",
+  "generated_at": "2026-12-18T17:12:18.584410+00:00",
   "count": 40,
   "articles": [
     {
@@ -43,6 +43,30 @@
       "summary": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud\nThe chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation fo"
     },
     {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "raw_summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.\n\nLiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+      "source": "The Hacker News",
+      "published": "Fri, 18 Dec 2026 17:32:23 +0530",
+      "summary": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft\nFlaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers di"
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "raw_summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.\n\n\"The July and December infrastructure point to the",
+      "source": "The Hacker News",
+      "published": "Fri, 18 Dec 2026 17:07:38 +0530",
+      "summary": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors\nA suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the"
+    },
+    {
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "raw_summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+      "source": "The Hacker News",
+      "published": "Fri, 18 Dec 2026 16:55:19 +0530",
+      "summary": "How to Prove Your AI Guardrails Stop Real Attacks\nSecurity teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same "
+    },
+    {
       "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
       "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
       "raw_summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.\n\nThe fixes are in versions 9.2.17 and 10.2.2, released on",
@@ -59,68 +83,60 @@
       "summary": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerab"
     },
     {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "raw_summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
-      "source": "The Hacker News",
-      "published": "Fri, 18 Dec 2026 11:34:58 +0530",
-      "summary": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft\nAn attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said"
-    },
-    {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "raw_summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
-      "source": "The Hacker News",
-      "published": "Fri, 18 Dec 2026 11:30:54 +0530",
-      "summary": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks\nAttackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege"
-    },
-    {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "raw_summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.\n\n\"",
-      "source": "The Hacker News",
-      "published": "Fri, 18 Dec 2026 10:51:43 +0530",
-      "summary": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution\nServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CV"
-    },
-    {
-      "title": "Show HN: Linear Algebra book (with Lean proofs)",
-      "link": "https://math3.tamnd.com/read/a1/",
-      "raw_summary": "<p>Article URL: <a href=\"https://math3.tamnd.com/read/a1/\">https://math3.tamnd.com/read/a1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50949129\">https://news.ycombinator.com/item?id=50949129</a></p>\n<p>Points: 19</p>\n<p># Comments: 7</p>",
+      "title": "Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "raw_summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953587\">https://news.ycombinator.com/item?id=50953587</a></p>\n<p>Points: 127</p>\n<p># Comments: 83</p>",
       "source": "Hacker News: Front Page",
-      "published": "Fri, 18 Dec 2026 09:42:33 +0000",
-      "summary": "Show HN: Linear Algebra book (with Lean proofs)\n<p>Article URL: <a href=\"https://math3.tamnd.com/read/a1/\">https://math3.tamnd.com/read/a1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50949129\">https://news.ycombinator.com/item?id=50949129</a></p>\n<p>Points: 19</p>\n<p># Co"
+      "published": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "summary": "Gemini Helium\n<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com"
     },
     {
-      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
-      "link": "https://www.fredrin.com",
-      "raw_summary": "<p>Article URL: <a href=\"https://www.fredrin.com\">https://www.fredrin.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948678\">https://news.ycombinator.com/item?id=50948678</a></p>\n<p>Points: 23</p>\n<p># Comments: 14</p>",
+      "title": "Ask HN: Intentional Typos on HN?",
+      "link": "https://news.ycombinator.com/item?id=50953555",
+      "raw_summary": "<p>Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard.<p>Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.<p>Perhaps there are a non-trivial number of users that are intentionally placing a typo in their comment to prove authenticity. This in theory could be the result of prompting the llm to include a spelling error (and the llm is bad at making 'good' typos), a manual edit after taking an output from an llm, or a comment that was not llm output but the commenter deliberately put a typo to show authenticity.<p>This is completely unscientific and I could be totally wrong. Also, I don't mean to be accusatory at all. The only issue would be if there are bots posting which means the comment isn't an idea connected to a real person at all.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953555\">https://news.ycombinator.com/item?id=50953555</a></p>\n<p>Points: 12</p>\n<p># Comments: 35</p>",
       "source": "Hacker News: Front Page",
-      "published": "Fri, 18 Dec 2026 08:48:20 +0000",
-      "summary": "Show HN: Fredrin.com – The Multiplayer Software Factory\n<p>Article URL: <a href=\"https://www.fredrin.com\">https://www.fredrin.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948678\">https://news.ycombinator.com/item?id=50948678</a></p>\n<p>Points: 23</p>\n<p># Comments: 14"
+      "published": "Fri, 18 Dec 2026 16:31:04 +0000",
+      "summary": "Ask HN: Intentional Typos on HN?\n<p>Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keybo"
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "raw_summary": "<p>Article URL: <a href=\"https://hamel.dev/blog/posts/benchmarks/\">https://hamel.dev/blog/posts/benchmarks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948647\">https://news.ycombinator.com/item?id=50948647</a></p>\n<p>Points: 79</p>\n<p># Comments: 29</p>",
+      "title": "Gemini Helium",
+      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "raw_summary": "<p>Article URL: <a href=\"https://docs.cloud.google.com/gemini/platform/models/gemini/helium\">https://docs.cloud.google.com/gemini/platform/models/gemini/helium</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953462\">https://news.ycombinator.com/item?id=50953462</a></p>\n<p>Points: 21</p>\n<p># Comments: 5</p>",
       "source": "Hacker News: Front Page",
-      "published": "Fri, 18 Dec 2026 08:44:07 +0000",
-      "summary": "Lies, Damned Lies, and AI Benchmarks\n<p>Article URL: <a href=\"https://hamel.dev/blog/posts/benchmarks/\">https://hamel.dev/blog/posts/benchmarks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948647\">https://news.ycombinator.com/item?id=50948647</a></p>\n<p>Points: 79</p>\n<p"
+      "published": "Fri, 18 Dec 2026 16:24:46 +0000",
+      "summary": "Gemini Helium\n<p>Article URL: <a href=\"https://docs.cloud.google.com/gemini/platform/models/gemini/helium\">https://docs.cloud.google.com/gemini/platform/models/gemini/helium</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953462\">https://news.ycombinator.com/item?id=50953462"
     },
     {
-      "title": "I almost got banned from Hacker News (2022)",
-      "link": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
-      "raw_summary": "<p>Article URL: <a href=\"https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/\">https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948607\">https://news.ycombinator.com/item?id=50948607</a></p>\n<p>Points: 35</p>\n<p># Comments: 39</p>",
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "raw_summary": "<p>Article URL: <a href=\"https://github.com/anthropics/rattle\">https://github.com/anthropics/rattle</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953345\">https://news.ycombinator.com/item?id=50953345</a></p>\n<p>Points: 126</p>\n<p># Comments: 62</p>",
       "source": "Hacker News: Front Page",
-      "published": "Fri, 18 Dec 2026 08:39:28 +0000",
-      "summary": "I almost got banned from Hacker News (2022)\n<p>Article URL: <a href=\"https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/\">https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948607\">https"
+      "published": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "summary": "Anthropic's Rattle Language\n<p>Article URL: <a href=\"https://github.com/anthropics/rattle\">https://github.com/anthropics/rattle</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953345\">https://news.ycombinator.com/item?id=50953345</a></p>\n<p>Points: 126</p>\n<p># Comments: 62<"
     },
     {
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "link": "https://arxiv.org/abs/2612.28743",
-      "raw_summary": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.28743\">https://arxiv.org/abs/2612.28743</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948271\">https://news.ycombinator.com/item?id=50948271</a></p>\n<p>Points: 49</p>\n<p># Comments: 46</p>",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "raw_summary": "<p>Article URL: <a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">https://openai.com/index/introducing-gpt-live-1-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953208\">https://news.ycombinator.com/item?id=50953208</a></p>\n<p>Points: 138</p>\n<p># Comments: 39</p>",
       "source": "Hacker News: Front Page",
-      "published": "Fri, 18 Dec 2026 07:55:04 +0000",
-      "summary": "What Should Students of Machine Learning Still Learn?\n<p>Article URL: <a href=\"https://arxiv.org/abs/2612.28743\">https://arxiv.org/abs/2612.28743</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948271\">https://news.ycombinator.com/item?id=50948271</a></p>\n<p>Points: 49</p>\n<"
+      "published": "Fri, 18 Dec 2026 16:04:39 +0000",
+      "summary": "GPT‑Live‑1.2 with full-duplex video\n<p>Article URL: <a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">https://openai.com/index/introducing-gpt-live-1-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953208\">https://news.ycombinator.com/item?id=50953208</a></p>\n<"
+    },
+    {
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "raw_summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "source": "TechCrunch",
+      "published": "Fri, 18 Dec 2026 17:04:15 +0000",
+      "summary": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’\nThe outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing."
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "raw_summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "source": "TechCrunch",
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "summary": "OpenAI adds live video chat to ChatGPT\nThis means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
     },
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview",
@@ -147,156 +163,148 @@
       "summary": "Tesla Cybercab crash in Texas comes amid robotaxi expansion\nThe single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area."
     },
     {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "raw_summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "source": "TechCrunch",
-      "published": "Thu, 17 Dec 2026 22:16:36 +0000",
-      "summary": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says\nThe chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
-    },
-    {
-      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-      "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-      "raw_summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-      "source": "TechCrunch",
-      "published": "Thu, 17 Dec 2026 21:03:48 +0000",
-      "summary": "VW spinoff Scout Motors will build an off-road Audi for the US market\nThe announcement Thursday marks a new role for Scout Motors as a contract manufacturer."
-    },
-    {
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "raw_summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "raw_summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
       "source": "Ars Technica",
-      "published": "Thu, 17 Dec 2026 21:45:45 +0000",
-      "summary": "OpenAI reportedly delays smart speaker as it mulls potential business use\nOpenAI canceled plans to unveil the gadget this year."
+      "published": "Fri, 18 Dec 2026 17:00:22 +0000",
+      "summary": "Anthropic wants to solve biology. It needs scientists’ help.\nA new program offers up to $100 million to pursue biology conjectures generated by Claude."
     },
     {
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-      "raw_summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "title": "Edible \"battery noodles\" used to power implants",
+      "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+      "raw_summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
       "source": "Ars Technica",
-      "published": "Thu, 17 Dec 2026 20:51:14 +0000",
-      "summary": "Celebrate the holidays with this nanoscale Christmas tree\nThe microstructure consists of 39 carbon atoms arranged in a Christmas tree shape."
+      "published": "Fri, 18 Dec 2026 17:00:17 +0000",
+      "summary": "Edible \"battery noodles\" used to power implants\nA biodegradable battery noodle can link up with devices in the digestive tract."
     },
     {
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "raw_summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "raw_summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
       "source": "Ars Technica",
-      "published": "Thu, 17 Dec 2026 19:51:27 +0000",
-      "summary": "Apple and Micron announce $8.5 billion deal for American-made memory\nMemory production for Apple's in-house modems is expected to begin in 2028."
+      "published": "Fri, 18 Dec 2026 16:33:45 +0000",
+      "summary": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen\nGemini Helium outclasses Hydrogen while using fewer tokens."
     },
     {
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "raw_summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+      "raw_summary": "Is one-handed use obsolete?",
       "source": "Ars Technica",
-      "published": "Thu, 17 Dec 2026 19:18:22 +0000",
-      "summary": "LG announces \"AI sidekick\" software for its 2027 monitors\nWith AIbyME, the new monitors can have an area dedicated to a chatbot."
+      "published": "Fri, 18 Dec 2026 15:47:52 +0000",
+      "summary": "Smartphones have been two-handed devices for years—wide foldables make it official\nIs one-handed use obsolete?"
     },
     {
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "raw_summary": "TikTok plans to appeal the Digital Services Act ruling.",
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "raw_summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
       "source": "Ars Technica",
-      "published": "Thu, 17 Dec 2026 18:46:25 +0000",
-      "summary": "TikTok fined $2 billion—largest yet under strict EU tech law\nTikTok plans to appeal the Digital Services Act ruling."
+      "published": "Fri, 18 Dec 2026 12:00:01 +0000",
+      "summary": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?\n\"Could there be a spot that could do that without putting the population at risk?\""
     },
     {
-      "title": "Why does Burnham want to scrap the House of Lords?",
-      "link": "https://www.ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c?syn-25a6b1a6=1",
-      "raw_summary": "And what does the UK prime minister want to replace it with?",
+      "title": "US stocks extend gains after one-day surge",
+      "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+      "raw_summary": "Wall Street reverses early losses to add to Thursday’s big rally",
       "source": "World",
-      "published": "Fri, 18 Dec 2026 11:05:49 GMT",
-      "summary": "Why does Burnham want to scrap the House of Lords?\nAnd what does the UK prime minister want to replace it with?"
+      "published": "Fri, 18 Dec 2026 16:30:05 GMT",
+      "summary": "US stocks extend gains after one-day surge\nWall Street reverses early losses to add to Thursday’s big rally"
     },
     {
-      "title": "EU targets Netflix in crackdown on British loophole",
-      "link": "https://www.ft.com/content/7b0157ce-0cc3-42ec-a57b-2dbc3b16f665?syn-25a6b1a6=1",
-      "raw_summary": "Brussels is considering forcing streaming companies to show more European content",
+      "title": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
+      "link": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
+      "raw_summary": "Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year",
       "source": "World",
-      "published": "Fri, 18 Dec 2026 11:00:08 GMT",
-      "summary": "EU targets Netflix in crackdown on British loophole\nBrussels is considering forcing streaming companies to show more European content"
+      "published": "Fri, 18 Dec 2026 16:21:46 GMT",
+      "summary": "Perella Weinberg shares plunge as rainmakers set to depart for rival\nWall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year"
     },
     {
-      "title": "FirstFT: Trump’s allies turn on each other",
-      "link": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
-      "raw_summary": "Also in today’s newsletter: cyber insurance claims surge, and positive signs for young people’s mental health",
+      "title": "The twisted victory of globalisation",
+      "link": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+      "raw_summary": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
       "source": "World",
-      "published": "Fri, 18 Dec 2026 10:27:09 GMT",
-      "summary": "FirstFT: Trump’s allies turn on each other\nAlso in today’s newsletter: cyber insurance claims surge, and positive signs for young people’s mental health"
+      "published": "Fri, 18 Dec 2026 16:00:09 GMT",
+      "summary": "The twisted victory of globalisation\nAmerica in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies"
+    },
+    {
+      "title": "Burnham has a plan — but can he pay for it?",
+      "link": "https://www.ft.com/content/3d725a0a-d45a-47e2-9c94-12a4058461e1?syn-25a6b1a6=1",
+      "raw_summary": "The PM’s opponents are right to frame it as 10 years of tax rises",
+      "source": "World",
+      "published": "Fri, 18 Dec 2026 15:58:50 GMT",
+      "summary": "Burnham has a plan — but can he pay for it?\nThe PM’s opponents are right to frame it as 10 years of tax rises"
     },
     {
       "title": "Germany is emerging from a multiyear slump, says Bundesbank",
       "link": "https://www.ft.com/content/372abac8-5cb2-4814-a9b8-ae8981321689?syn-25a6b1a6=1",
-      "raw_summary": "Europe’s largest economy set to grow by 1% for four years in a row, says new forecast",
+      "raw_summary": "Europe’s largest economy set to grow by 1% for four years in a row, according to new forecast",
       "source": "World",
-      "published": "Fri, 18 Dec 2026 10:00:07 GMT",
-      "summary": "Germany is emerging from a multiyear slump, says Bundesbank\nEurope’s largest economy set to grow by 1% for four years in a row, says new forecast"
+      "published": "Fri, 18 Dec 2026 14:38:58 GMT",
+      "summary": "Germany is emerging from a multiyear slump, says Bundesbank\nEurope’s largest economy set to grow by 1% for four years in a row, according to new forecast"
     },
     {
-      "title": "Burnham defends plan to scrap House of Lords",
-      "link": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
-      "raw_summary": "Prime minister says new senate would be ‘halfway house’ before a fully elected upper chamber",
-      "source": "World",
-      "published": "Fri, 18 Dec 2026 09:59:51 GMT",
-      "summary": "Burnham defends plan to scrap House of Lords\nPrime minister says new senate would be ‘halfway house’ before a fully elected upper chamber"
-    },
-    {
-      "title": "AI Gives Teenage Hackers Skills Once Reserved for Nations",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-17/ai-gives-teen-hackers-skills-once-reserved-for-nations-video",
-      "raw_summary": "Yotam Segev, Cyera Co-Founder and former IDF cybersecurity expert, says AI is democratizing hacking skills once reserved for nation-states. \"Now a teenager in their underwear in their mother's basement can actually conduct those level of hacks,\" he tells Bloomberg's Tom Mackenzie, Anna Edwards, and Valerie Tytel on \"The Opening Trade.\"\n\n(Corrects guest's former affiliation.) (Source: Bloomberg)",
+      "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
+      "raw_summary": "The European Central Bank will probably have to raise interest rates further to deliver inflation of 2% by 2029, Governing Council member Pierre Wunsch said.",
       "source": "Bloomberg Markets",
-      "published": "Thu, 17 Dec 2026 12:08:45 GMT",
-      "summary": "AI Gives Teenage Hackers Skills Once Reserved for Nations\nYotam Segev, Cyera Co-Founder and former IDF cybersecurity expert, says AI is democratizing hacking skills once reserved for nation-states. \"Now a teenager in their underwear in their mother's basement can actually conduct those level of hack"
+      "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+      "summary": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target\nThe European Central Bank will probably have to raise interest rates further to deliver inflation of 2% by 2029, Governing Council member Pierre Wunsch said."
     },
     {
-      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-      "raw_summary": "US equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron Technology Inc. cooled enthusiasm for artificial intelligence stocks.",
+      "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels",
+      "raw_summary": "The US Senate passed the farm bill that allows year-round, nationwide sales of higher-ethanol gasoline in a long-awaited victory for agricultural groups eager to boost demand for swelling corn supplies.",
       "source": "Bloomberg Markets",
-      "published": "Thu, 17 Dec 2026 22:19:55 GMT",
-      "summary": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap\nUS equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron Technology Inc. cooled enthusiasm for artificial intelligence stocks."
+      "published": "Fri, 18 Dec 2026 15:50:10 GMT",
+      "summary": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels\nThe US Senate passed the farm bill that allows year-round, nationwide sales of higher-ethanol gasoline in a long-awaited victory for agricultural groups eager to boost demand for swelling corn supplies."
     },
     {
-      "title": "Three Trades You Should’ve Made In 2026",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-18/opinion-three-trades-you-should-ve-made-in-2026-video",
-      "raw_summary": "If you could go back to the beginning of 2026, where would you have invested your money? Bloomberg Opinion columnist John Authers breaks down some of the most lucrative trades of the year with his fictional hedge fund Hindsight Capital LLC. (Source: Bloomberg)",
+      "title": "CFTC Prediction Market Plan Stirs Alarm in Derivatives Industry",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/cftc-prediction-market-plan-stirs-alarm-in-derivatives-industry",
+      "raw_summary": "A recent regulatory proposal aimed at strengthening protections for prediction market bettors has alarmed Wall Street firms that fear it could upend a system they’ve relied on for decades to trade financial derivatives.",
       "source": "Bloomberg Markets",
-      "published": "Fri, 18 Dec 2026 11:31:55 GMT",
-      "summary": "Three Trades You Should’ve Made In 2026\nIf you could go back to the beginning of 2026, where would you have invested your money? Bloomberg Opinion columnist John Authers breaks down some of the most lucrative trades of the year with his fictional hedge fund Hindsight Capital LLC. (Source: Bloomberg)"
+      "published": "Fri, 18 Dec 2026 17:00:21 GMT",
+      "summary": "CFTC Prediction Market Plan Stirs Alarm in Derivatives Industry\nA recent regulatory proposal aimed at strengthening protections for prediction market bettors has alarmed Wall Street firms that fear it could upend a system they’ve relied on for decades to trade financial derivatives."
     },
     {
-      "title": "People Splurge Before The Plaza Closes For Renovations",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-18/new-yorkers-splurge-before-the-plaza-hotel-closes-for-renovations",
-      "raw_summary": "New York City’s iconic Plaza Hotel will close for “at least four years” as it undergoes renovations to its landmark-protected facade. As a result, New Yorkers and tourists are splurging to get one last stay at the hotel. @sarahffoster has more. (Source: Bloomberg)",
+      "title": "Venezuela Venture Fund Draws Investors in IPO With $1 Entry",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry",
+      "raw_summary": "Venezuela’s first venture capital fund dedicated to tech and transportation began trading on the Caracas Stock Exchange this week, the latest sign of a revival in the country’s capital markets after years of financial isolation.",
       "source": "Bloomberg Markets",
-      "published": "Fri, 18 Dec 2026 11:00:49 GMT",
-      "summary": "People Splurge Before The Plaza Closes For Renovations\nNew York City’s iconic Plaza Hotel will close for “at least four years” as it undergoes renovations to its landmark-protected facade. As a result, New Yorkers and tourists are splurging to get one last stay at the hotel. @sarahffoster has more. "
+      "published": "Fri, 18 Dec 2026 16:43:08 GMT",
+      "summary": "Venezuela Venture Fund Draws Investors in IPO With $1 Entry\nVenezuela’s first venture capital fund dedicated to tech and transportation began trading on the Caracas Stock Exchange this week, the latest sign of a revival in the country’s capital markets after years of financial isolation."
     },
     {
-      "title": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-18/eu-forces-board-another-russian-shadow-fleet-tanker-outside-bloc",
-      "raw_summary": "The European Union’s naval force boarded an oil tanker in the Gulf of Aden that the bloc suspects is linked to Russia’s shadow fleet, as it steps up efforts to target sanctioned vessels, including outside European waters.",
+      "title": "Tech Drives Broad Rally in US Stocks as Rebound Powers Ahead",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+      "raw_summary": "US equities were on track for a third day of gains, continuing a dramatic rebound following a weeks-long selloff.",
       "source": "Bloomberg Markets",
-      "published": "Fri, 18 Dec 2026 10:52:52 GMT",
-      "summary": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc\nThe European Union’s naval force boarded an oil tanker in the Gulf of Aden that the bloc suspects is linked to Russia’s shadow fleet, as it steps up efforts to target sanctioned vessels, including outside European waters."
+      "published": "Fri, 18 Dec 2026 13:04:10 GMT",
+      "summary": "Tech Drives Broad Rally in US Stocks as Rebound Powers Ahead\nUS equities were on track for a third day of gains, continuing a dramatic rebound following a weeks-long selloff."
     },
     {
-      "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+      "title": "Bitcoin’s year in summary: More pain, less gain",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+      "raw_summary": "",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published": "Fri, 18 Dec 2026 12:22:40 +0000",
+      "summary": "Bitcoin’s year in summary: More pain, less gain\n"
+    },
+    {
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
       "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "published": "Fri, 18 Dec 2026 10:37:46 +0000",
-      "summary": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains\n"
+      "summary": "Live updates: Bitcoin pulls off worst levels as stocks edge higher\n"
     },
     {
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
       "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "published": "Fri, 18 Dec 2026 07:52:10 +0000",
-      "summary": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.\n"
+      "summary": "Bank of Japan lifts rates to 31-year high as global tightening picks up\n"
     },
     {
       "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
@@ -313,14 +321,6 @@
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "published": "Thu, 17 Dec 2026 21:47:02 +0000",
       "summary": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations\n"
-    },
-    {
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "raw_summary": "",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Thu, 17 Dec 2026 20:44:33 +0000",
-      "summary": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027\n"
     }
   ]
 }
