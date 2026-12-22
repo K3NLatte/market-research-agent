@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:56:21.199233+00:00",
+  "generated_at": "2026-12-22T05:16:13.148071+00:00",
   "count": 40,
   "articles": [
     {
@@ -43,6 +43,30 @@
       "summary": "Lawmakers Probe Data Security at ID Verification Firms\nLawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses"
     },
     {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "raw_summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.\n\nThe iPhone maker said the issue was addressed by restricting",
+      "source": "The Hacker News",
+      "published": "Tue, 22 Dec 2026 08:09:40 +0530",
+      "summary": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks\nApple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0"
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "raw_summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.\n\nThe campaign is being tracked by the tech giant under the moniker Storm-3429.\n\n\"The activity involved unauthorized access and use of application credentials used to access",
+      "source": "The Hacker News",
+      "published": "Tue, 22 Dec 2026 07:58:11 +0530",
+      "summary": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign\nMicrosoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19,"
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "raw_summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert.\n\n\"We are treating this matter as a high priority and are working",
+      "source": "The Hacker News",
+      "published": "Tue, 22 Dec 2026 07:56:28 +0530",
+      "summary": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants\nMarketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have temporarily t"
+    },
+    {
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
       "raw_summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.\n\nCredentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
@@ -59,68 +83,44 @@
       "summary": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member\nA suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former member"
     },
     {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "raw_summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.\n\nThe attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
-      "source": "The Hacker News",
-      "published": "Mon, 21 Dec 2026 23:39:44 +0530",
-      "summary": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages\nA flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has s"
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "raw_summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
-      "source": "The Hacker News",
-      "published": "Mon, 21 Dec 2026 23:26:57 +0530",
-      "summary": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks\nA threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity, observed by Russia"
-    },
-    {
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "raw_summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
-      "source": "The Hacker News",
-      "published": "Mon, 21 Dec 2026 20:40:41 +0530",
-      "summary": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More\nSomewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much"
-    },
-    {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "raw_summary": "<p>Article URL: <a href=\"https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\">https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50999227\">https://news.ycombinator.com/item?id=50999227</a></p>\n<p>Points: 35</p>\n<p># Comments: 2</p>",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "raw_summary": "<p>Article URL: <a href=\"https://github.com/day50-dev/unrefuse\">https://github.com/day50-dev/unrefuse</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51001491\">https://news.ycombinator.com/item?id=51001491</a></p>\n<p>Points: 11</p>\n<p># Comments: 0</p>",
       "source": "Hacker News: Front Page",
-      "published": "Mon, 21 Dec 2026 23:34:20 +0000",
-      "summary": "Opus 5.6 can't write a tokenizer\n<p>Article URL: <a href=\"https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\">https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50999227\">https://news.ycombinator.com/item?id=5"
+      "published": "Tue, 22 Dec 2026 03:39:25 +0000",
+      "summary": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals\n<p>Article URL: <a href=\"https://github.com/day50-dev/unrefuse\">https://github.com/day50-dev/unrefuse</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51001491\">https://news.ycombinator.com/item?id"
     },
     {
-      "title": "An Update from the GameMaker Team",
-      "link": "https://gamemaker.io/en/blog/gamemaker-team-update",
-      "raw_summary": "<p>Article URL: <a href=\"https://gamemaker.io/en/blog/gamemaker-team-update\">https://gamemaker.io/en/blog/gamemaker-team-update</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50999149\">https://news.ycombinator.com/item?id=50999149</a></p>\n<p>Points: 12</p>\n<p># Comments: 1</p>",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "raw_summary": "<p>Article URL: <a href=\"https://kevinnbass.github.io/anthropic-network-money-congress/\">https://kevinnbass.github.io/anthropic-network-money-congress/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51001448\">https://news.ycombinator.com/item?id=51001448</a></p>\n<p>Points: 113</p>\n<p># Comments: 22</p>",
       "source": "Hacker News: Front Page",
-      "published": "Mon, 21 Dec 2026 23:26:51 +0000",
-      "summary": "An Update from the GameMaker Team\n<p>Article URL: <a href=\"https://gamemaker.io/en/blog/gamemaker-team-update\">https://gamemaker.io/en/blog/gamemaker-team-update</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50999149\">https://news.ycombinator.com/item?id=50999149</a></p>\n<p>"
+      "published": "Tue, 22 Dec 2026 03:33:41 +0000",
+      "summary": "Sitting Congress members have ties to Anthropic\n<p>Article URL: <a href=\"https://kevinnbass.github.io/anthropic-network-money-congress/\">https://kevinnbass.github.io/anthropic-network-money-congress/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51001448\">https://news.ycombi"
     },
     {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "link": "https://iacr.org/policy/ai_statement.html",
-      "raw_summary": "<p>Article URL: <a href=\"https://iacr.org/policy/ai_statement.html\">https://iacr.org/policy/ai_statement.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50998800\">https://news.ycombinator.com/item?id=50998800</a></p>\n<p>Points: 14</p>\n<p># Comments: 4</p>",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "link": "https://news.ycombinator.com/item?id=51000903",
+      "raw_summary": "<p>Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914<p>\"Opus 5.6's safeguards stopped the response above\"</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000903\">https://news.ycombinator.com/item?id=51000903</a></p>\n<p>Points: 94</p>\n<p># Comments: 10</p>",
       "source": "Hacker News: Front Page",
-      "published": "Mon, 21 Dec 2026 22:56:11 +0000",
-      "summary": "IACR Board Statement on AI and the Future of Open Cryptographic Research\n<p>Article URL: <a href=\"https://iacr.org/policy/ai_statement.html\">https://iacr.org/policy/ai_statement.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50998800\">https://news.ycombinator.com/item?id"
+      "published": "Tue, 22 Dec 2026 02:25:42 +0000",
+      "summary": "Anthropic and Opus 5.6 safeguards block researching your own family tree\n<p>Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914<p>\"Opus 5.6's safeguards stopped the response above\"</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinat"
     },
     {
-      "title": "The unreasonable effectiveness of affine transformations",
-      "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-      "raw_summary": "<p>Article URL: <a href=\"https://liorpachter.wordpress.com/2026/12/21/affine-transformations/\">https://liorpachter.wordpress.com/2026/12/21/affine-transformations/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50998337\">https://news.ycombinator.com/item?id=50998337</a></p>\n<p>Points: 17</p>\n<p># Comments: 1</p>",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "raw_summary": "<p>Article URL: <a href=\"https://mutable.cc/blog/deepseek-is-crushing-anthropic/\">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000839\">https://news.ycombinator.com/item?id=51000839</a></p>\n<p>Points: 247</p>\n<p># Comments: 105</p>",
       "source": "Hacker News: Front Page",
-      "published": "Mon, 21 Dec 2026 22:14:26 +0000",
-      "summary": "The unreasonable effectiveness of affine transformations\n<p>Article URL: <a href=\"https://liorpachter.wordpress.com/2026/12/21/affine-transformations/\">https://liorpachter.wordpress.com/2026/12/21/affine-transformations/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50998337"
+      "published": "Tue, 22 Dec 2026 02:18:16 +0000",
+      "summary": "DeepSeek prices may be causing Anthropic to influence government regulations\n<p>Article URL: <a href=\"https://mutable.cc/blog/deepseek-is-crushing-anthropic/\">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000839\">http"
     },
     {
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "raw_summary": "<p>Article URL: <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months\">https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50998128\">https://news.ycombinator.com/item?id=50998128</a></p>\n<p>Points: 77</p>\n<p># Comments: 34</p>",
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "raw_summary": "<p>Article URL: <a href=\"https://www.kimi.ai/blog/kimi-k3-2-flash\">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000756\">https://news.ycombinator.com/item?id=51000756</a></p>\n<p>Points: 300</p>\n<p># Comments: 75</p>",
       "source": "Hacker News: Front Page",
-      "published": "Mon, 21 Dec 2026 22:00:36 +0000",
-      "summary": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known\n<p>Article URL: <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-serv"
+      "published": "Tue, 22 Dec 2026 02:10:43 +0000",
+      "summary": "Kimi K3.2 Flash\n<p>Article URL: <a href=\"https://www.kimi.ai/blog/kimi-k3-2-flash\">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000756\">https://news.ycombinator.com/item?id=51000756</a></p>\n<p>Points: 300</p>\n<p># Comments: 75</p>"
     },
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -133,10 +133,10 @@
     {
       "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
       "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "raw_summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+      "raw_summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
       "source": "TechCrunch",
       "published": "Mon, 21 Dec 2026 21:46:02 +0000",
-      "summary": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory\nSyitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel."
+      "summary": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory\nSyitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel."
     },
     {
       "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
@@ -203,84 +203,84 @@
       "summary": "Robots build solar farms as US solar power growth faces labor shortage\nOne robot can install 600 solar panels per day in tandem with a human coworker."
     },
     {
-      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
-      "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-      "raw_summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+      "title": "Carl Icahn’s empire brought low by billions in bad market bets",
+      "link": "https://www.ft.com/content/bf20a3c9-7750-4d10-bb80-55c00b4ad6a1?syn-25a6b1a6=1",
+      "raw_summary": "Famous corporate raider faces a financial reckoning after a series of hedges unravelled",
       "source": "World",
-      "published": "Mon, 21 Dec 2026 23:11:12 GMT",
-      "summary": "US lawmakers vote for sweeping controls on AI chip exports to China\nBipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal"
+      "published": "Tue, 22 Dec 2026 05:00:23 GMT",
+      "summary": "Carl Icahn’s empire brought low by billions in bad market bets\nFamous corporate raider faces a financial reckoning after a series of hedges unravelled"
     },
     {
-      "title": "UN to appoint its first interim leader in more than 60 years",
-      "link": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
-      "raw_summary": "Veteran official Catherine Pollard to serve as secretary-general for two months after Security Council powers fail to agree on long-term holder of the role",
+      "title": "Winter Wonderland is lost in translation",
+      "link": "https://www.ft.com/content/f014305f-e293-4045-ba1f-5061503c42b1?syn-25a6b1a6=1",
+      "raw_summary": "The Christmas funfair in London’s Hyde Park faces growing pains as its new operators try to export the concept",
       "source": "World",
-      "published": "Mon, 21 Dec 2026 22:26:16 GMT",
-      "summary": "UN to appoint its first interim leader in more than 60 years\nVeteran official Catherine Pollard to serve as secretary-general for two months after Security Council powers fail to agree on long-term holder of the role"
+      "published": "Tue, 22 Dec 2026 05:00:23 GMT",
+      "summary": "Winter Wonderland is lost in translation\nThe Christmas funfair in London’s Hyde Park faces growing pains as its new operators try to export the concept"
     },
     {
-      "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
-      "link": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
-      "raw_summary": "Gifted shares in aerospace company stand to become second-largest philanthropic gift on record",
+      "title": "UK looks to allies to help build sovereign AI models",
+      "link": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+      "raw_summary": "The scale of capital required to create ‘BritGPT’ would be beyond Britain’s means alone, a UK official said",
       "source": "World",
-      "published": "Mon, 21 Dec 2026 21:59:01 GMT",
-      "summary": "Musk and SpaceX donation to Trump Accounts could top $20bn\nGifted shares in aerospace company stand to become second-largest philanthropic gift on record"
+      "published": "Tue, 22 Dec 2026 05:00:23 GMT",
+      "summary": "UK looks to allies to help build sovereign AI models\nThe scale of capital required to create ‘BritGPT’ would be beyond Britain’s means alone, a UK official said"
     },
     {
-      "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
-      "link": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
-      "raw_summary": "Ten-day suspension at the Los Bronces facility comes after intervention by environmental regulator",
+      "title": "Lion Finance proves London’s deal traffic runs both ways",
+      "link": "https://www.ft.com/content/4f6bc00e-c238-471b-95a0-911a632e1363?syn-25a6b1a6=1",
+      "raw_summary": "Amid all the departures from the city, there are still bright spots",
       "source": "World",
-      "published": "Mon, 21 Dec 2026 19:28:28 GMT",
-      "summary": "Anglo American shuts Chilean copper mine as pollution crisis deepens\nTen-day suspension at the Los Bronces facility comes after intervention by environmental regulator"
+      "published": "Tue, 22 Dec 2026 05:00:23 GMT",
+      "summary": "Lion Finance proves London’s deal traffic runs both ways\nAmid all the departures from the city, there are still bright spots"
     },
     {
-      "title": "Do countries need their own AI models?",
-      "link": "https://www.ft.com/content/ecb46268-b4e5-4860-b894-d9be75f4414c?syn-25a6b1a6=1",
-      "raw_summary": "Non-US nations should look at sharing technology capabilities",
+      "title": "Euro set for biggest yearly drop in more than a decade",
+      "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+      "raw_summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
       "source": "World",
-      "published": "Mon, 21 Dec 2026 18:26:03 GMT",
-      "summary": "Do countries need their own AI models?\nNon-US nations should look at sharing technology capabilities"
+      "published": "Tue, 22 Dec 2026 05:00:14 GMT",
+      "summary": "Euro set for biggest yearly drop in more than a decade\nFrance’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency"
     },
     {
-      "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-      "raw_summary": "Asian technology stocks may come under pressure Tuesday after losses in US chipmakers raised fresh doubts over the durability of the artificial intelligence rebound, with thin holiday trading threatening to amplify market swings.",
+      "title": "India Finds Trade Allies in West to Counter China Dominance",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance",
+      "raw_summary": "India is increasingly aligning its trade and strategic interests with Western nations as China’s growing economic dominance and tariff wars reshape the world order.",
       "source": "Bloomberg Markets",
-      "published": "Mon, 21 Dec 2026 22:06:56 GMT",
-      "summary": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap\nAsian technology stocks may come under pressure Tuesday after losses in US chipmakers raised fresh doubts over the durability of the artificial intelligence rebound, with thin holiday trading threatening to amplify market swings."
+      "published": "Tue, 22 Dec 2026 02:30:00 GMT",
+      "summary": "India Finds Trade Allies in West to Counter China Dominance\nIndia is increasingly aligning its trade and strategic interests with Western nations as China’s growing economic dominance and tariff wars reshape the world order."
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 22",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
-      "raw_summary": "Oil steadied, with vessel attacks in the Middle East and a meeting between Israel’s new leader and President Donald Trump in focus.",
+      "title": "Europe Car Sales Extend Gains as Chinese Rivals Turn Up Pressure",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/europe-car-sales-extend-gains-as-chinese-rivals-turn-up-pressure",
+      "raw_summary": "European car sales rose for a 10th straight month in November, with rising demand in electric vehicles fueling competition between local manufacturers and Chinese rivals.",
       "source": "Bloomberg Markets",
-      "published": "Mon, 21 Dec 2026 23:02:32 GMT",
-      "summary": "Latest Oil Market News and Analysis for Dec. 22\nOil steadied, with vessel attacks in the Middle East and a meeting between Israel’s new leader and President Donald Trump in focus."
+      "published": "Tue, 22 Dec 2026 05:00:00 GMT",
+      "summary": "Europe Car Sales Extend Gains as Chinese Rivals Turn Up Pressure\nEuropean car sales rose for a 10th straight month in November, with rising demand in electric vehicles fueling competition between local manufacturers and Chinese rivals."
     },
     {
-      "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
-      "raw_summary": "The chief executive of South Korea’s Meritz Financial Group Inc. repeats a mantra so often that it’s emblazoned on the company’s webpage: a minority shareholder’s share is worth just as much as a major owner’s.",
+      "title": "Pernod, Carlsberg Take India IPO Route as Alcohol Market Surges",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/pernod-carlsberg-take-india-ipo-route-as-alcohol-market-surges",
+      "raw_summary": "Liquor makers are turning to India’s equity markets to fund expansion as rising demand for premium beers, whiskies and other spirits fuel growth.",
       "source": "Bloomberg Markets",
-      "published": "Mon, 21 Dec 2026 23:00:00 GMT",
-      "summary": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market\nThe chief executive of South Korea’s Meritz Financial Group Inc. repeats a mantra so often that it’s emblazoned on the company’s webpage: a minority shareholder’s share is worth just as much as a major owner’s."
+      "published": "Tue, 22 Dec 2026 04:57:40 GMT",
+      "summary": "Pernod, Carlsberg Take India IPO Route as Alcohol Market Surges\nLiquor makers are turning to India’s equity markets to fund expansion as rising demand for premium beers, whiskies and other spirits fuel growth."
     },
     {
-      "title": "Chinese-Built Railway Offers Hope to Malaysia’s Poor East Coast",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-built-railway-offers-hope-to-malaysia-s-poor-east-coast",
-      "raw_summary": "For Ahmad Nazri Che Omar, the opening this month of a railway linking Malaysia’s impoverished northeast to its prosperous west coast couldn’t come soon enough.",
+      "title": "China ETFs Reach Record Sizes as National Team Ramps Up Support",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/china-etfs-reach-record-sizes-as-national-team-ramps-up-support",
+      "raw_summary": "Two of China’s largest growth-focused exchange-traded funds favored by state-backed investors have swollen to record sizes, signaling authorities’ greater efforts to put a floor under a weakening stock market.",
       "source": "Bloomberg Markets",
-      "published": "Mon, 21 Dec 2026 23:00:00 GMT",
-      "summary": "Chinese-Built Railway Offers Hope to Malaysia’s Poor East Coast\nFor Ahmad Nazri Che Omar, the opening this month of a railway linking Malaysia’s impoverished northeast to its prosperous west coast couldn’t come soon enough."
+      "published": "Tue, 22 Dec 2026 04:55:42 GMT",
+      "summary": "China ETFs Reach Record Sizes as National Team Ramps Up Support\nTwo of China’s largest growth-focused exchange-traded funds favored by state-backed investors have swollen to record sizes, signaling authorities’ greater efforts to put a floor under a weakening stock market."
     },
     {
-      "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
-      "raw_summary": "Even as the war in the Middle East squeezes the global liquefied natural gas market, the industry is bracing for a $300 billion avalanche of new supply that threatens to turn a shortage into a glut.",
+      "title": "China's Human Patients Drive Global Drug Development",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-human-patients-drive-global-drug-development-video",
+      "raw_summary": "Human drug trials are booming in China, giving families hope and exposing them to risks they may not fully understand. Bloomberg's Amber Tong explains how China has become a leading center for clinical trials, with 45% of the world’s newly launched trials for innovative drugs last year.  (Source: Bloomberg)",
       "source": "Bloomberg Markets",
-      "published": "Mon, 21 Dec 2026 23:00:00 GMT",
-      "summary": "LNG Glut Fears Resurface With $300 Billion Investment Splurge\nEven as the war in the Middle East squeezes the global liquefied natural gas market, the industry is bracing for a $300 billion avalanche of new supply that threatens to turn a shortage into a glut."
+      "published": "Tue, 22 Dec 2026 04:48:49 GMT",
+      "summary": "China's Human Patients Drive Global Drug Development\nHuman drug trials are booming in China, giving families hope and exposing them to risks they may not fully understand. Bloomberg's Amber Tong explains how China has become a leading center for clinical trials, with 45% of the world’s newly launche"
     },
     {
       "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
