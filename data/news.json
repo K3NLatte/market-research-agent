@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:03:18.448022+00:00",
+  "generated_at": "2026-12-28T15:14:20.409618+00:00",
   "count": 40,
   "articles": [
     {
@@ -43,6 +43,38 @@
       "summary": "Lawmakers Probe Data Security at ID Verification Firms\nLawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses"
     },
     {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "raw_summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+      "source": "The Hacker News",
+      "published": "Mon, 28 Dec 2026 11:16:55 +0530",
+      "summary": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups\nA critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-F"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "raw_summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+      "source": "The Hacker News",
+      "published": "Mon, 28 Dec 2026 10:04:56 +0530",
+      "summary": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved\nAn unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud work"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "raw_summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.\n\nThe vulnerability, tracked as",
+      "source": "The Hacker News",
+      "published": "Mon, 28 Dec 2026 09:46:20 +0530",
+      "summary": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled\nA critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releas"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "raw_summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.\n\nHaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+      "source": "The Hacker News",
+      "published": "Mon, 28 Dec 2026 09:19:24 +0530",
+      "summary": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public\nAttackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and "
+    },
+    {
       "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
       "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
       "raw_summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.\n\nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
@@ -51,76 +83,60 @@
       "summary": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks\nOpening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict"
     },
     {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "raw_summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.\n\nIn a small number of cases, the breach also led",
-      "source": "The Hacker News",
-      "published": "Sat, 26 Dec 2026 14:17:44 +0530",
-      "summary": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs\nItalian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.\n\nThe incident, w"
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "raw_summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "source": "The Hacker News",
-      "published": "Sat, 26 Dec 2026 12:16:11 +0530",
-      "summary": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data\nAustralian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News"
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "raw_summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-      "source": "The Hacker News",
-      "published": "Sat, 26 Dec 2026 03:40:54 +0530",
-      "summary": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects\nA global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-lon"
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "raw_summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "source": "The Hacker News",
-      "published": "Fri, 25 Dec 2026 23:58:52 +0530",
-      "summary": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites\nCybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress "
-    },
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "raw_summary": "<p>Article URL: <a href=\"https://twitter.com/addyosmani/status/2137276318526148657\">https://twitter.com/addyosmani/status/2137276318526148657</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080837\">https://news.ycombinator.com/item?id=51080837</a></p>\n<p>Points: 211</p>\n<p># Comments: 73</p>",
+      "title": "Ask HN: What's your optimistic take on Software Engineering going forward?",
+      "link": "https://news.ycombinator.com/item?id=51088098",
+      "raw_summary": "<p>There's no shortage of doomerismm about software engineering as a profession and given recent advances in AI, it's easy to imagine the most negative scenario of the job being automated away. However there's also probably a more optimistic probable scenario too. What might that look like?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51088098\">https://news.ycombinator.com/item?id=51088098</a></p>\n<p>Points: 14</p>\n<p># Comments: 29</p>",
       "source": "Hacker News: Front Page",
-      "published": "Mon, 28 Dec 2026 02:32:15 +0000",
-      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop\n<p>Article URL: <a href=\"https://twitter.com/addyosmani/status/2137276318526148657\">https://twitter.com/addyosmani/status/2137276318526148657</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080837\">https://news.y"
+      "published": "Mon, 28 Dec 2026 14:30:45 +0000",
+      "summary": "Ask HN: What's your optimistic take on Software Engineering going forward?\n<p>There's no shortage of doomerismm about software engineering as a profession and given recent advances in AI, it's easy to imagine the most negative scenario of the job being automated away. However there's also probably a"
     },
     {
-      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "link": "https://arxiv.org/abs/2612.32252",
-      "raw_summary": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.32252\">https://arxiv.org/abs/2612.32252</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080492\">https://news.ycombinator.com/item?id=51080492</a></p>\n<p>Points: 18</p>\n<p># Comments: 7</p>",
+      "title": "OpenSSH 10.7 Released",
+      "link": "https://www.openssh.org/releasenotes.html",
+      "raw_summary": "<p>Article URL: <a href=\"https://www.openssh.org/releasenotes.html\">https://www.openssh.org/releasenotes.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51087429\">https://news.ycombinator.com/item?id=51087429</a></p>\n<p>Points: 161</p>\n<p># Comments: 18</p>",
       "source": "Hacker News: Front Page",
-      "published": "Mon, 28 Dec 2026 01:49:16 +0000",
-      "summary": "Researchers use RH lean formalization to leap frog Qwens's math abilities\n<p>Article URL: <a href=\"https://arxiv.org/abs/2612.32252\">https://arxiv.org/abs/2612.32252</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080492\">https://news.ycombinator.com/item?id=51080492</a></p>"
+      "published": "Mon, 28 Dec 2026 13:41:43 +0000",
+      "summary": "OpenSSH 10.7 Released\n<p>Article URL: <a href=\"https://www.openssh.org/releasenotes.html\">https://www.openssh.org/releasenotes.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51087429\">https://news.ycombinator.com/item?id=51087429</a></p>\n<p>Points: 161</p>\n<p># Comments:"
     },
     {
-      "title": "Why people don't use RSS readers",
-      "link": "https://dynomight.net/feed-readers/",
-      "raw_summary": "<p>Article URL: <a href=\"https://dynomight.net/feed-readers/\">https://dynomight.net/feed-readers/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080118\">https://news.ycombinator.com/item?id=51080118</a></p>\n<p>Points: 28</p>\n<p># Comments: 17</p>",
+      "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+      "link": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+      "raw_summary": "<p>Article URL: <a href=\"https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g\">https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51087392\">https://news.ycombinator.com/item?id=51087392</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
       "source": "Hacker News: Front Page",
-      "published": "Mon, 28 Dec 2026 01:08:01 +0000",
-      "summary": "Why people don't use RSS readers\n<p>Article URL: <a href=\"https://dynomight.net/feed-readers/\">https://dynomight.net/feed-readers/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080118\">https://news.ycombinator.com/item?id=51080118</a></p>\n<p>Points: 28</p>\n<p># Comments: 1"
+      "published": "Mon, 28 Dec 2026 13:38:58 +0000",
+      "summary": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account\n<p>Article URL: <a href=\"https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g\">https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.c"
     },
     {
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "link": "https://axxzywastaken.github.io/aurora-feed/",
-      "raw_summary": "<p>Article URL: <a href=\"https://axxzywastaken.github.io/aurora-feed/\">https://axxzywastaken.github.io/aurora-feed/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080048\">https://news.ycombinator.com/item?id=51080048</a></p>\n<p>Points: 218</p>\n<p># Comments: 93</p>",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "raw_summary": "<p>Article URL: <a href=\"https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/\">https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086990\">https://news.ycombinator.com/item?id=51086990</a></p>\n<p>Points: 60</p>\n<p># Comments: 7</p>",
       "source": "Hacker News: Front Page",
-      "published": "Mon, 28 Dec 2026 00:56:44 +0000",
-      "summary": "M4 Max on Linux: up to 2.8× the battery life\n<p>Article URL: <a href=\"https://axxzywastaken.github.io/aurora-feed/\">https://axxzywastaken.github.io/aurora-feed/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080048\">https://news.ycombinator.com/item?id=51080048</a></p>\n<p>P"
+      "published": "Mon, 28 Dec 2026 13:07:00 +0000",
+      "summary": "A SpaceX Odyssey: Hacking the Starlink User Terminal\n<p>Article URL: <a href=\"https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/\">https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-termina"
     },
     {
-      "title": "I want my MTV Rewind",
-      "link": "https://wantmymtv.org/",
-      "raw_summary": "<p>Article URL: <a href=\"https://wantmymtv.org/\">https://wantmymtv.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080029\">https://news.ycombinator.com/item?id=51080029</a></p>\n<p>Points: 25</p>\n<p># Comments: 12</p>",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "raw_summary": "<p>Article URL: <a href=\"https://fastapi.tiangolo.com/tutorial/mcp/\">https://fastapi.tiangolo.com/tutorial/mcp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086720\">https://news.ycombinator.com/item?id=51086720</a></p>\n<p>Points: 60</p>\n<p># Comments: 17</p>",
       "source": "Hacker News: Front Page",
-      "published": "Mon, 28 Dec 2026 00:54:50 +0000",
-      "summary": "I want my MTV Rewind\n<p>Article URL: <a href=\"https://wantmymtv.org/\">https://wantmymtv.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080029\">https://news.ycombinator.com/item?id=51080029</a></p>\n<p>Points: 25</p>\n<p># Comments: 12</p>"
+      "published": "Mon, 28 Dec 2026 12:43:26 +0000",
+      "summary": "FastAPI now supports MCP (powered by FastMCP)\n<p>Article URL: <a href=\"https://fastapi.tiangolo.com/tutorial/mcp/\">https://fastapi.tiangolo.com/tutorial/mcp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086720\">https://news.ycombinator.com/item?id=51086720</a></p>\n<p>Poin"
+    },
+    {
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "raw_summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "published": "Mon, 28 Dec 2026 15:00:00 +0000",
+      "summary": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield\nEvery year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along w"
+    },
+    {
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "raw_summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+      "source": "TechCrunch",
+      "published": "Mon, 28 Dec 2026 14:04:00 +0000",
+      "summary": "Energy storage had a big 2026. Its future looks even brighter.\nLithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further."
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -147,20 +163,28 @@
       "summary": "Elizabeth Holmes has a new legal team\nElizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel."
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "raw_summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "source": "TechCrunch",
-      "published": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "summary": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography\nIt can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "raw_summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "source": "Ars Technica",
+      "published": "Mon, 28 Dec 2026 14:00:34 +0000",
+      "summary": "Pigeons in mo-cap gear show how attention spreads predator alerts\nAwareness of predators seems to spread like a contagion through gaze networks."
     },
     {
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "raw_summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "source": "TechCrunch",
-      "published": "Sun, 27 Dec 2026 17:18:49 +0000",
-      "summary": "Vodafone says cyberattack affected ‘limited information about some customers’\nMobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\""
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "raw_summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "source": "Ars Technica",
+      "published": "Mon, 28 Dec 2026 13:00:38 +0000",
+      "summary": "2026 was the year that AI changed security forever\nThe good, the bad, and the hype of AI's role in today's security regimens."
+    },
+    {
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "raw_summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+      "source": "Ars Technica",
+      "published": "Mon, 28 Dec 2026 12:00:05 +0000",
+      "summary": "TV Technica: Our picks for best 2026 shows\nStreaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection."
     },
     {
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -179,148 +203,124 @@
       "summary": "Celebrate nature's wild and wacky creatures with Animal Oddballs\nRyan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's <em>Underdogs</em>"
     },
     {
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "raw_summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "source": "Ars Technica",
-      "published": "Thu, 24 Dec 2026 15:00:23 +0000",
-      "summary": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets\nWatching Earth from spacecraft to understand what living planets look like."
-    },
-    {
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "raw_summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "source": "Ars Technica",
-      "published": "Thu, 24 Dec 2026 13:00:41 +0000",
-      "summary": "The best tech of 2026 wasn't the stuff companies wanted me to buy\nCheap hardware, custom firmware, and the enduring joy of doing it yourself."
-    },
-    {
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "raw_summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "source": "Ars Technica",
-      "published": "Thu, 24 Dec 2026 12:00:10 +0000",
-      "summary": "We made some big predictions for 2026 in spaceflight. How did we do?\nWe're still waiting on 14 of the 20 things we thought might happen in 2026."
-    },
-    {
-      "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
-      "link": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
-      "raw_summary": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
+      "title": "Trump claims Cuba had ‘unbelievably sophisticated’ weapons",
+      "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
+      "raw_summary": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
       "source": "World",
-      "published": "Mon, 28 Dec 2026 02:39:01 GMT",
-      "summary": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market\nPlummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy"
+      "published": "Mon, 28 Dec 2026 15:07:20 GMT",
+      "summary": "Trump claims Cuba had ‘unbelievably sophisticated’ weapons\nAssault on Havana’s drone and missile programme capped months-long pressure campaign"
     },
     {
-      "title": "HSBC cracks down on property loans in Hong Kong",
-      "link": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
-      "raw_summary": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+      "title": "How Trump’s pressure campaign against Cuba escalated",
+      "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
+      "raw_summary": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
       "source": "World",
-      "published": "Mon, 28 Dec 2026 01:31:51 GMT",
-      "summary": "HSBC cracks down on property loans in Hong Kong\nBank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals"
+      "published": "Mon, 28 Dec 2026 15:03:34 GMT",
+      "summary": "How Trump’s pressure campaign against Cuba escalated\nUS president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January"
     },
     {
-      "title": "Voters will not wait another decade for change, union chief warns Burnham",
-      "link": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8?syn-25a6b1a6=1",
-      "raw_summary": "TUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills",
+      "title": "US attacks Havana naval base in escalation of pressure campaign",
+      "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+      "raw_summary": "Cuba denounces ‘limited but completely unjustified attack’",
       "source": "World",
-      "published": "Mon, 28 Dec 2026 00:01:00 GMT",
-      "summary": "Voters will not wait another decade for change, union chief warns Burnham\nTUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills"
+      "published": "Mon, 28 Dec 2026 14:47:18 GMT",
+      "summary": "US attacks Havana naval base in escalation of pressure campaign\nCuba denounces ‘limited but completely unjustified attack’"
     },
     {
-      "title": "Trump says China export controls bill will become law without his signature",
-      "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-      "raw_summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+      "title": "US college athletes get a lesson in unequal economics",
+      "link": "https://www.ft.com/content/2f9cd935-d954-4388-a47b-aebe8bca650d?syn-25a6b1a6=1",
+      "raw_summary": "Claiming that the spirit of ‘amateur’ sports justifies different rules is hard to square when there is so much money at stake",
       "source": "World",
-      "published": "Sun, 27 Dec 2026 23:35:47 GMT",
-      "summary": "Trump says China export controls bill will become law without his signature\nPresident reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US"
+      "published": "Mon, 28 Dec 2026 14:19:57 GMT",
+      "summary": "US college athletes get a lesson in unequal economics\nClaiming that the spirit of ‘amateur’ sports justifies different rules is hard to square when there is so much money at stake"
     },
     {
-      "title": "US builds up military presence near Cuba as speculation of strike mounts",
-      "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-      "raw_summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+      "title": "Trump’s Cuban fireworks are a gamble",
+      "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
+      "raw_summary": "Will the leadership in Havana retaliate or dig in?",
       "source": "World",
-      "published": "Sun, 27 Dec 2026 22:38:57 GMT",
-      "summary": "US builds up military presence near Cuba as speculation of strike mounts\nTrump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises"
+      "published": "Mon, 28 Dec 2026 12:39:45 GMT",
+      "summary": "Trump’s Cuban fireworks are a gamble\nWill the leadership in Havana retaliate or dig in?"
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 28",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
-      "raw_summary": "Oil steadied, erasing an early drop, as tanker attacks continued in the Persian Gulf region and tensions rose across the wider Middle East.",
-      "source": "Bloomberg Markets",
-      "published": "Sun, 27 Dec 2026 23:05:58 GMT",
-      "summary": "Latest Oil Market News and Analysis for Dec. 28\nOil steadied, erasing an early drop, as tanker attacks continued in the Persian Gulf region and tensions rose across the wider Middle East."
-    },
-    {
-      "title": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap",
+      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
       "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-      "raw_summary": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Treasuries rose on haven demand.",
+      "raw_summary": "Flaring geopolitical hostility jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies driving down stocks, emerging assets and cryptocurrencies while pushing up the dollar.",
       "source": "Bloomberg Markets",
       "published": "Sun, 27 Dec 2026 22:04:48 GMT",
-      "summary": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap\nAsian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Treasuries rose on haven demand."
+      "summary": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap\nFlaring geopolitical hostility jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies driving down stocks, emerging assets and cryptocurrencies while pushing up the dollar."
     },
     {
-      "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
-      "raw_summary": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)",
+      "title": "Dollar Jumps on Cuba Airstrike, Sinking Riskier EM Assets",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
+      "raw_summary": "The US dollar jumped after President Donald Trump launched an airstrike on military sites in Cuba, fueling demand for havens and sinking riskier emerging-market assets.",
       "source": "Bloomberg Markets",
-      "published": "Mon, 28 Dec 2026 02:45:57 GMT",
-      "summary": "Trump Signals He’ll Allow China Chip Curbs to Become Law\nDonald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)"
+      "published": "Mon, 28 Dec 2026 08:29:24 GMT",
+      "summary": "Dollar Jumps on Cuba Airstrike, Sinking Riskier EM Assets\nThe US dollar jumped after President Donald Trump launched an airstrike on military sites in Cuba, fueling demand for havens and sinking riskier emerging-market assets."
     },
     {
-      "title": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
-      "raw_summary": "The gauge has shed more than 3% in December, undoing some of the gains from its stellar November rally.",
+      "title": "US Stocks Fall as Chip Stocks Slump with China Curbs in Focus",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+      "raw_summary": "US stocks slipped on Monday on worries about escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to the concerns.",
       "source": "Bloomberg Markets",
-      "published": "Mon, 28 Dec 2026 02:43:06 GMT",
-      "summary": "India Nifty Seeks to Defy History for 11th Straight Year of Gains\nThe gauge has shed more than 3% in December, undoing some of the gains from its stellar November rally."
+      "published": "Mon, 28 Dec 2026 09:37:00 GMT",
+      "summary": "US Stocks Fall as Chip Stocks Slump with China Curbs in Focus\nUS stocks slipped on Monday on worries about escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard "
     },
     {
-      "title": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-      "raw_summary": "Gold fell at the start of a holiday-shortened week as the US dollar gained and investors tracked renewed clashes in the Middle East.",
+      "title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video",
+      "raw_summary": "On this episode of Stock Movers:\n\n- Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba.\n- Nvidia (NDVA) shares are falling after President Trump signaled that he will allow proposed curbs on Chinese access to chips to become law.\n- Coinbase (COIN) is falling amid other crypto stocks dip after hackers attacked Coinbase. The stock dropped in premarket trading after a “small amount” of corporate cash was taken in the hack reported on Dec. 25 (Source: Bloomberg)",
       "source": "Bloomberg Markets",
-      "published": "Mon, 28 Dec 2026 00:06:55 GMT",
-      "summary": "Gold Drops as Investors Track Impact of Rising Mideast Tensions\nGold fell at the start of a holiday-shortened week as the US dollar gained and investors tracked renewed clashes in the Middle East."
+      "published": "Mon, 28 Dec 2026 14:28:30 GMT",
+      "summary": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers\nOn this episode of Stock Movers:\n\n- Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba.\n- Nvidia (NDVA) shares are falling after President Trump signaled t"
     },
     {
-      "title": "How to talk to journalists: State of Crypto",
-      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-      "raw_summary": "",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Sun, 27 Dec 2026 19:30:00 +0000",
-      "summary": "How to talk to journalists: State of Crypto\n"
+      "title": "Miami’s Little Havana Reacts to US Strikes on Cuba",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/miami-s-little-havana-reacts-to-us-strikes-on-cuba-video-my7cfu3p",
+      "raw_summary": "Residents of Little Havana in Miami, Florida gather together in the streets following US airstrikes on military sites in Cuba. (Source: Bloomberg)",
+      "source": "Bloomberg Markets",
+      "published": "Mon, 28 Dec 2026 13:59:26 GMT",
+      "summary": "Miami’s Little Havana Reacts to US Strikes on Cuba\nResidents of Little Havana in Miami, Florida gather together in the streets following US airstrikes on military sites in Cuba. (Source: Bloomberg)"
     },
     {
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Sat, 26 Dec 2026 17:30:00 +0000",
-      "summary": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds\n"
+      "published": "Mon, 28 Dec 2026 10:20:49 +0000",
+      "summary": "Lido moves $400 million in ether after contractor breach cuts staking returns\n"
     },
     {
-      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Sat, 26 Dec 2026 12:30:00 +0000",
-      "summary": "AI models built to catch bitcoin criminals look far better on paper than they are\n"
+      "published": "Mon, 28 Dec 2026 08:35:30 +0000",
+      "summary": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity\n"
     },
     {
-      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Sat, 26 Dec 2026 02:00:00 +0000",
-      "summary": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.\n"
+      "published": "Mon, 28 Dec 2026 07:54:30 +0000",
+      "summary": "U.S. launches military strike on Cuba. Bitcoin and gold drop\n"
     },
     {
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
       "raw_summary": "",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Fri, 25 Dec 2026 17:00:00 +0000",
-      "summary": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company\n"
+      "published": "Mon, 28 Dec 2026 07:07:51 +0000",
+      "summary": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought\n"
+    },
+    {
+      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+      "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+      "raw_summary": "",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published": "Mon, 28 Dec 2026 05:31:28 +0000",
+      "summary": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem\n"
     }
   ]
 }
