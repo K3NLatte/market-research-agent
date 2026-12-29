@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:18:37.048719+00:00",
+  "generated_at": "2026-12-29T22:57:41.142482+00:00",
   "count": 40,
   "articles": [
     {
@@ -43,6 +43,30 @@
       "summary": "Lawmakers Probe Data Security at ID Verification Firms\nLawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses"
     },
     {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "raw_summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.\n\n\"The attacker exploited a vulnerability involving an employee",
+      "source": "The Hacker News",
+      "published": "Tue, 29 Dec 2026 21:41:48 +0530",
+      "summary": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack\nGoogle on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took"
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "raw_summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+      "source": "The Hacker News",
+      "published": "Tue, 29 Dec 2026 21:41:45 +0530",
+      "summary": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code\nAnthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a stat"
+    },
+    {
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "raw_summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+      "source": "The Hacker News",
+      "published": "Tue, 29 Dec 2026 21:37:53 +0530",
+      "summary": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough\nCustomers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe fla"
+    },
+    {
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
       "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
       "raw_summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
@@ -59,108 +83,100 @@
       "summary": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code\nLivewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not "
     },
     {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "raw_summary": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
-      "source": "The Hacker News",
-      "published": "Tue, 29 Dec 2026 17:45:11 +0530",
-      "summary": "A Defensive Framework to Mitigate Agentic Attacks\nThe intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and ni"
-    },
-    {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "raw_summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -",
-      "source": "The Hacker News",
-      "published": "Tue, 29 Dec 2026 17:33:05 +0530",
-      "summary": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rock"
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "raw_summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
-      "source": "The Hacker News",
-      "published": "Tue, 29 Dec 2026 13:20:25 +0530",
-      "summary": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages\nA maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS scor"
-    },
-    {
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "link": "https://github.com/constantterm/gln/tree/main",
-      "raw_summary": "<p>Article URL: <a href=\"https://github.com/constantterm/gln/tree/main\">https://github.com/constantterm/gln/tree/main</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51103319\">https://news.ycombinator.com/item?id=51103319</a></p>\n<p>Points: 13</p>\n<p># Comments: 1</p>",
+      "title": "String operations are evil, pick a better data structure instead",
+      "link": "https://boppreh.com/strings",
+      "raw_summary": "<p>Article URL: <a href=\"https://boppreh.com/strings\">https://boppreh.com/strings</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51110347\">https://news.ycombinator.com/item?id=51110347</a></p>\n<p>Points: 14</p>\n<p># Comments: 2</p>",
       "source": "Hacker News: Front Page",
-      "published": "Tue, 29 Dec 2026 13:22:29 +0000",
-      "summary": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.\n<p>Article URL: <a href=\"https://github.com/constantterm/gln/tree/main\">https://github.com/constantterm/gln/tree/main</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51103319\">https://news.ycombinator.com/item?i"
+      "published": "Tue, 29 Dec 2026 21:29:12 +0000",
+      "summary": "String operations are evil, pick a better data structure instead\n<p>Article URL: <a href=\"https://boppreh.com/strings\">https://boppreh.com/strings</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51110347\">https://news.ycombinator.com/item?id=51110347</a></p>\n<p>Points: 14</p>\n"
     },
     {
-      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
-      "link": "https://github.com/constantterm/gln",
-      "raw_summary": "<p>Article URL: <a href=\"https://github.com/constantterm/gln\">https://github.com/constantterm/gln</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51102377\">https://news.ycombinator.com/item?id=51102377</a></p>\n<p>Points: 33</p>\n<p># Comments: 9</p>",
+      "title": "Simulation of Gravitation",
+      "link": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+      "raw_summary": "<p>Article URL: <a href=\"https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/\">https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109911\">https://news.ycombinator.com/item?id=51109911</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
       "source": "Hacker News: Front Page",
-      "published": "Tue, 29 Dec 2026 11:58:22 +0000",
-      "summary": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis\n<p>Article URL: <a href=\"https://github.com/constantterm/gln\">https://github.com/constantterm/gln</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51102377\">https://news.ycombinator.com/item?id=511023"
+      "published": "Tue, 29 Dec 2026 21:01:40 +0000",
+      "summary": "Simulation of Gravitation\n<p>Article URL: <a href=\"https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/\">https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109911\">https://news.ycombina"
     },
     {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "raw_summary": "<p>Article URL: <a href=\"https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html\">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51102198\">https://news.ycombinator.com/item?id=51102198</a></p>\n<p>Points: 283</p>\n<p># Comments: 163</p>",
+      "title": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
+      "raw_summary": "<p>For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but short and not just a textbook?<p>To put it like karpathy, a high “eurekas per second”</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109767\">https://news.ycombinator.com/item?id=51109767</a></p>\n<p>Points: 114</p>\n<p># Comments: 79</p>",
       "source": "Hacker News: Front Page",
-      "published": "Tue, 29 Dec 2026 11:37:46 +0000",
-      "summary": "Sony updates PlayStation privacy policy with AI rules users can't opt out of\n<p>Article URL: <a href=\"https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html\">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Son"
+      "published": "Tue, 29 Dec 2026 20:50:58 +0000",
+      "summary": "Ask HN: Best short but information dense books?\n<p>For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations<p>Any other bo"
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "raw_summary": "<p>Article URL: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51101985\">https://news.ycombinator.com/item?id=51101985</a></p>\n<p>Points: 224</p>\n<p># Comments: 84</p>",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "raw_summary": "<p>Article URL: <a href=\"https://www.openwall.com/lists/oss-security/2026/12/29/9\">https://www.openwall.com/lists/oss-security/2026/12/29/9</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109304\">https://news.ycombinator.com/item?id=51109304</a></p>\n<p>Points: 95</p>\n<p># Comments: 15</p>",
       "source": "Hacker News: Front Page",
-      "published": "Tue, 29 Dec 2026 11:12:53 +0000",
-      "summary": "Anthropic removes Claude feature that silently scanned your devices\n<p>Article URL: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module"
+      "published": "Tue, 29 Dec 2026 20:17:47 +0000",
+      "summary": "ConfusedTCP: Linux remote kernel memory corruption on default configuration\n<p>Article URL: <a href=\"https://www.openwall.com/lists/oss-security/2026/12/29/9\">https://www.openwall.com/lists/oss-security/2026/12/29/9</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109304\">htt"
     },
     {
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "raw_summary": "<p>Article URL: <a href=\"https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html\">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51101836\">https://news.ycombinator.com/item?id=51101836</a></p>\n<p>Points: 123</p>\n<p># Comments: 34</p>",
+      "title": "How Postgres Gets Developed",
+      "link": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "raw_summary": "<p>Article URL: <a href=\"https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/\">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109285\">https://news.ycombinator.com/item?id=51109285</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
       "source": "Hacker News: Front Page",
-      "published": "Tue, 29 Dec 2026 10:54:19 +0000",
-      "summary": "Those times the US military tried to shoot down the planet Venus\n<p>Article URL: <a href=\"https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html\">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+      "published": "Tue, 29 Dec 2026 20:16:18 +0000",
+      "summary": "How Postgres Gets Developed\n<p>Article URL: <a href=\"https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/\">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109285\">https"
     },
     {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "raw_summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "raw_summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "source": "TechCrunch",
-      "published": "Mon, 28 Dec 2026 22:30:28 +0000",
-      "summary": "AI’s gift to workers in 2027 could be more security holes to patch\nAI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+      "published": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "summary": "XPeng CEO says humanoid robots could become more profitable than its cars\nXPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "raw_summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "raw_summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
       "source": "TechCrunch",
-      "published": "Mon, 28 Dec 2026 21:27:00 +0000",
-      "summary": "Can a word-guessing game keep AI under control?\nPerplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+      "published": "Tue, 29 Dec 2026 19:44:30 +0000",
+      "summary": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.\nSteve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into"
     },
     {
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "raw_summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "raw_summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
       "source": "TechCrunch",
-      "published": "Mon, 28 Dec 2026 21:24:37 +0000",
-      "summary": "Megaspeed now faces criminal charges in Singapore\nSingapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back "
+      "published": "Tue, 29 Dec 2026 16:17:00 +0000",
+      "summary": "Why nuclear startups are supersizing their small modular reactors\nNuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants."
     },
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "raw_summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "raw_summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "source": "TechCrunch",
-      "published": "Mon, 28 Dec 2026 20:33:01 +0000",
-      "summary": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027\nAs OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+      "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "summary": "Nvidia’s biggest startup bets since 2023, from AI labs to robots\nOver the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
     },
     {
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-      "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-      "raw_summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "raw_summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
       "source": "TechCrunch",
-      "published": "Mon, 28 Dec 2026 19:41:10 +0000",
-      "summary": "Talk softly and carry a smart ring? Six dictation gadgets for the new year\nDictation gadgets are coming in different form factors, like rings, keypads, and earbuds."
+      "published": "Tue, 29 Dec 2026 16:00:00 +0000",
+      "summary": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield\nEvery year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them spe"
+    },
+    {
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "raw_summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "source": "Ars Technica",
+      "published": "Tue, 29 Dec 2026 20:41:40 +0000",
+      "summary": "Politics overrules personal experience: partisanship and antidepressants\nReading people info on RFK Jr.'s statements makes an existing polarization worse."
+    },
+    {
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "raw_summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "source": "Ars Technica",
+      "published": "Tue, 29 Dec 2026 18:10:01 +0000",
+      "summary": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel\nFive out of six times, the egg (including the yolk) was still intact after impact."
     },
     {
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
@@ -187,100 +203,100 @@
       "summary": "Trump's attempts to prop up coal aren't working\nCoal is down over 6% from a year ago, with wind and solar still expanding."
     },
     {
-      "title": "Scientists turned fish cells into lasers",
-      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "raw_summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-      "source": "Ars Technica",
-      "published": "Mon, 28 Dec 2026 19:35:02 +0000",
-      "summary": "Scientists turned fish cells into lasers\nNo word on whether the fish were ill-tempered, before or after the lasers."
+      "title": "Death toll climbs as El Niño ravages South America",
+      "link": "https://www.ft.com/content/0a780d37-a83b-442a-894d-78a8cbcc775c?syn-25a6b1a6=1",
+      "raw_summary": "State of emergency declared across several nations with health and economic concerns as dengue fever spikes in Peru",
+      "source": "World",
+      "published": "Tue, 29 Dec 2026 20:09:43 GMT",
+      "summary": "Death toll climbs as El Niño ravages South America\nState of emergency declared across several nations with health and economic concerns as dengue fever spikes in Peru"
     },
     {
-      "title": "Why zombie-ant corpses linger longer",
-      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "raw_summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-      "source": "Ars Technica",
-      "published": "Mon, 28 Dec 2026 17:05:07 +0000",
-      "summary": "Why zombie-ant corpses linger longer\nInfected ant cadavers lasted months longer than other infected arthropod remains."
+      "title": "US attack prompts Cuban clampdown on dissidents",
+      "link": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
+      "raw_summary": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength",
+      "source": "World",
+      "published": "Tue, 29 Dec 2026 18:23:10 GMT",
+      "summary": "US attack prompts Cuban clampdown on dissidents\nProminent human rights defender detained and police patrols deployed as communist regime seeks show of strength"
     },
     {
-      "title": "World leaders intensify condemnation of US strikes on Cuba",
+      "title": "Russia and China condemn US strikes on Cuba",
       "link": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
-      "raw_summary": "British Prime Minister Andy Burnham says London ‘can’t support’ American attack",
+      "raw_summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
       "source": "World",
-      "published": "Tue, 29 Dec 2026 12:55:57 GMT",
-      "summary": "World leaders intensify condemnation of US strikes on Cuba\nBritish Prime Minister Andy Burnham says London ‘can’t support’ American attack"
+      "published": "Tue, 29 Dec 2026 18:18:13 GMT",
+      "summary": "Russia and China condemn US strikes on Cuba\nPutin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session"
     },
     {
-      "title": "UK parliament to snub Chinese premier during visit",
-      "link": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1",
-      "raw_summary": "Li Qiang will not be invited to address MPs and peers during next month’s trip in response to Beijing’s sanctions against several British legislators",
+      "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+      "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+      "raw_summary": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
       "source": "World",
-      "published": "Tue, 29 Dec 2026 12:07:47 GMT",
-      "summary": "UK parliament to snub Chinese premier during visit\nLi Qiang will not be invited to address MPs and peers during next month’s trip in response to Beijing’s sanctions against several British legislators"
+      "published": "Tue, 29 Dec 2026 18:15:47 GMT",
+      "summary": "Tech CEOs to testify in Democrats’ first big hearing on AI safety\nElon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9"
     },
     {
-      "title": "Cuba — and Trump’s craving to appear strong",
-      "link": "https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1",
-      "raw_summary": "The world should be on notice about the US president’s escalating bias for chaos",
+      "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+      "link": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+      "raw_summary": "The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say",
       "source": "World",
-      "published": "Tue, 29 Dec 2026 11:41:24 GMT",
-      "summary": "Cuba — and Trump’s craving to appear strong\nThe world should be on notice about the US president’s escalating bias for chaos"
+      "published": "Tue, 29 Dec 2026 18:00:09 GMT",
+      "summary": "Democrats have limited options to quickly halt Trump’s Cuba campaign\nThe incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say"
     },
     {
-      "title": "Brazil’s corporate defaults reach highest level in a decade",
-      "link": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
-      "raw_summary": "Elevated interest rates put pressure on companies",
-      "source": "World",
-      "published": "Tue, 29 Dec 2026 11:00:02 GMT",
-      "summary": "Brazil’s corporate defaults reach highest level in a decade\nElevated interest rates put pressure on companies"
-    },
-    {
-      "title": "FirstFT: A look at Cuban drones Trump claims threatened the US",
-      "link": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
-      "raw_summary": "Also in today’s newsletter: Shell’s court challenges",
-      "source": "World",
-      "published": "Tue, 29 Dec 2026 09:57:39 GMT",
-      "summary": "FirstFT: A look at Cuban drones Trump claims threatened the US\nAlso in today’s newsletter: Shell’s court challenges"
-    },
-    {
-      "title": "‘Easy Short’ Is Wrong Call for Crude as Risks Persist, Sen Says",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/-easy-short-is-wrong-call-for-crude-as-risks-persist-sen-says",
-      "raw_summary": "Energy Aspects Ltd.’s Amrita Sen warned that Wall Street’s near-unanimous bearish consensus on crude oil heading into 2027 is dangerously one-sided, setting up the risk of fresh volatility.",
+      "title": "Asian Stocks Set to Drop as AI Concerns Resurface: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+      "raw_summary": "Asian stocks were poised to fall as concerns over potential US curbs on artificial intelligence model developers to address cybersecurity risks stoked fresh doubts about the durability of one of the hottest trades of the year.",
       "source": "Bloomberg Markets",
-      "published": "Tue, 29 Dec 2026 13:47:00 GMT",
-      "summary": "‘Easy Short’ Is Wrong Call for Crude as Risks Persist, Sen Says\nEnergy Aspects Ltd.’s Amrita Sen warned that Wall Street’s near-unanimous bearish consensus on crude oil heading into 2027 is dangerously one-sided, setting up the risk of fresh volatility."
+      "published": "Tue, 29 Dec 2026 22:20:55 GMT",
+      "summary": "Asian Stocks Set to Drop as AI Concerns Resurface: Markets Wrap\nAsian stocks were poised to fall as concerns over potential US curbs on artificial intelligence model developers to address cybersecurity risks stoked fresh doubts about the durability of one of the hottest trades of the year."
     },
     {
-      "title": "Credit Traders to Traverse a Minefield of Imperiled Debt in 2027",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/credit-traders-to-traverse-a-minefield-of-imperiled-debt-in-2027",
-      "raw_summary": "Many investors see rising funding costs, intense competition for capital and looming maturities on a massive pile of debt setting up an arduous 2027 for heavily indebted companies teetering on the brink of default.",
-      "source": "Bloomberg Markets",
-      "published": "Tue, 29 Dec 2026 13:45:00 GMT",
-      "summary": "Credit Traders to Traverse a Minefield of Imperiled Debt in 2027\nMany investors see rising funding costs, intense competition for capital and looming maturities on a massive pile of debt setting up an arduous 2027 for heavily indebted companies teetering on the brink of default."
-    },
-    {
-      "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-      "raw_summary": "US stocks futures were slightly lower on Tuesday as investors continue to grapple with the impact of US military strikes on Cuba and potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
-      "source": "Bloomberg Markets",
-      "published": "Tue, 29 Dec 2026 13:41:04 GMT",
-      "summary": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba\nUS stocks futures were slightly lower on Tuesday as investors continue to grapple with the impact of US military strikes on Cuba and potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips."
-    },
-    {
-      "title": "Somalia Asks US to Drop Money-Transfer Curb Plan to Protect Poor",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/somalia-asks-us-to-drop-money-transfer-curb-plan-to-protect-poor",
-      "raw_summary": "Somalia urged the US to abandon plans to restrict money transfers to the Horn of Africa nation‚ warning that the move would hurt its poorest households․",
-      "source": "Bloomberg Markets",
-      "published": "Tue, 29 Dec 2026 13:35:51 GMT",
-      "summary": "Somalia Asks US to Drop Money-Transfer Curb Plan to Protect Poor\nSomalia urged the US to abandon plans to restrict money transfers to the Horn of Africa nation‚ warning that the move would hurt its poorest households․"
-    },
-    {
-      "title": "US Equity Futures Waver as Treasury Yields Rise: Markets Wrap",
+      "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
       "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-      "raw_summary": "US equity futures slipped, with Treasury yields rising as investors assessed the impact of US chip-export restrictions and geopolitical tensions on global markets.",
+      "raw_summary": "Stocks dropped on concern about a more aggressive US approach to reining in artificial intelligence model developers amid cybersecurity risks. Bond yields rose.",
       "source": "Bloomberg Markets",
       "published": "Mon, 28 Dec 2026 22:17:00 GMT",
-      "summary": "US Equity Futures Waver as Treasury Yields Rise: Markets Wrap\nUS equity futures slipped, with Treasury yields rising as investors assessed the impact of US chip-export restrictions and geopolitical tensions on global markets."
+      "summary": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap\nStocks dropped on concern about a more aggressive US approach to reining in artificial intelligence model developers amid cybersecurity risks. Bond yields rose."
+    },
+    {
+      "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
+      "raw_summary": "Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased.",
+      "source": "Bloomberg Markets",
+      "published": "Tue, 29 Dec 2026 10:31:20 GMT",
+      "summary": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease\nEmerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased."
+    },
+    {
+      "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+      "raw_summary": "US stocks ended the trading session lower on Tuesday, dragged down by investor anxieties over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
+      "source": "Bloomberg Markets",
+      "published": "Tue, 29 Dec 2026 13:41:04 GMT",
+      "summary": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross\nUS stocks ended the trading session lower on Tuesday, dragged down by investor anxieties over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-power"
+    },
+    {
+      "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
+      "raw_summary": "Jurrien Timmer, director of global macro at Fidelity, says inflation has remained above the Fed’s 2% target for years and appears entrenched around 3%, making it likely consumers will continue to face higher costs. Speaking on \"Bloomberg Markets,\" Timmer argues even two additional rate hikes could merely bring policy to neutral, not restrictive. (Source: Bloomberg)",
+      "source": "Bloomberg Markets",
+      "published": "Tue, 29 Dec 2026 20:47:51 GMT",
+      "summary": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says\nJurrien Timmer, director of global macro at Fidelity, says inflation has remained above the Fed’s 2% target for years and appears entrenched around 3%, making it likely consumers will continue to face higher costs. Speaking on \"Bloombe"
+    },
+    {
+      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+      "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+      "raw_summary": "",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published": "Tue, 29 Dec 2026 19:11:41 +0000",
+      "summary": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial\n"
+    },
+    {
+      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+      "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+      "raw_summary": "",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published": "Tue, 29 Dec 2026 15:36:05 +0000",
+      "summary": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers\n"
     },
     {
       "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
@@ -305,22 +321,6 @@
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "published": "Tue, 29 Dec 2026 07:05:23 +0000",
       "summary": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins\n"
-    },
-    {
-      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-      "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
-      "raw_summary": "",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Tue, 29 Dec 2026 06:55:28 +0000",
-      "summary": "U.S. 10-year yield could log its first year-end above 5% since 2001\n"
-    },
-    {
-      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-      "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-      "raw_summary": "",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Tue, 29 Dec 2026 05:10:02 +0000",
-      "summary": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks\n"
     }
   ]
 }
