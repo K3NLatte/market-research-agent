@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:32:55.944046+00:00",
+  "generated_at": "2026-12-31T13:43:05.737298+00:00",
   "count": 40,
   "articles": [
     {
@@ -43,6 +43,38 @@
       "summary": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day\nMicrosoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpat"
     },
     {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "raw_summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.\n\n\"We took",
+      "source": "The Hacker News",
+      "published": "Thu, 31 Dec 2026 17:24:01 +0530",
+      "summary": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions\nGitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aware "
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "raw_summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.\n\nThere is no evidence that the incident had any material impact, with no source code, customer or",
+      "source": "The Hacker News",
+      "published": "Thu, 31 Dec 2026 14:21:31 +0530",
+      "summary": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft\nArtificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempt"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "raw_summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe Trellix HX Console flaws added to the KEV catalog are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An",
+      "source": "The Hacker News",
+      "published": "Thu, 31 Dec 2026 14:18:35 +0530",
+      "summary": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilit"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "raw_summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+      "source": "The Hacker News",
+      "published": "Thu, 31 Dec 2026 14:04:19 +0530",
+      "summary": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices\nGoogle has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out h"
+    },
+    {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
       "raw_summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.\n\nDeprecation means the agency now advises moving off the two",
@@ -51,76 +83,44 @@
       "summary": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries\nThe U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establis"
     },
     {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "raw_summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\n\nNo login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
-      "source": "The Hacker News",
-      "published": "Thu, 31 Dec 2026 06:48:44 +0530",
-      "summary": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts\nAttackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker"
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "raw_summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "source": "The Hacker News",
-      "published": "Thu, 31 Dec 2026 06:44:13 +0530",
-      "summary": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure\nAn artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness t"
-    },
-    {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "raw_summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
-      "source": "The Hacker News",
-      "published": "Wed, 30 Dec 2026 20:48:58 +0530",
-      "summary": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds\nA mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took"
-    },
-    {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "raw_summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\n\n  CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
-      "source": "The Hacker News",
-      "published": "Wed, 30 Dec 2026 20:37:26 +0530",
-      "summary": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls\nUniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critica"
-    },
-    {
-      "title": "Computer, Please",
-      "link": "https://computerplease.dev/",
-      "raw_summary": "<p>Article URL: <a href=\"https://computerplease.dev/\">https://computerplease.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51127216\">https://news.ycombinator.com/item?id=51127216</a></p>\n<p>Points: 64</p>\n<p># Comments: 29</p>",
+      "title": "Performance Prompts",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "raw_summary": "<p>Article URL: <a href=\"https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html\">https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51131787\">https://news.ycombinator.com/item?id=51131787</a></p>\n<p>Points: 31</p>\n<p># Comments: 5</p>",
       "source": "Hacker News: Front Page",
-      "published": "Thu, 31 Dec 2026 01:19:32 +0000",
-      "summary": "Computer, Please\n<p>Article URL: <a href=\"https://computerplease.dev/\">https://computerplease.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51127216\">https://news.ycombinator.com/item?id=51127216</a></p>\n<p>Points: 64</p>\n<p># Comments: 29</p>"
+      "published": "Thu, 31 Dec 2026 12:15:39 +0000",
+      "summary": "Performance Prompts\n<p>Article URL: <a href=\"https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html\">https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51131787\">https://news.ycombinator.com/it"
     },
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "raw_summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\">https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51127182\">https://news.ycombinator.com/item?id=51127182</a></p>\n<p>Points: 219</p>\n<p># Comments: 58</p>",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "raw_summary": "<p>Article URL: <a href=\"https://fedia.io/m/fediverse@lemmy.world/t/4716636\">https://fedia.io/m/fediverse@lemmy.world/t/4716636</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51131263\">https://news.ycombinator.com/item?id=51131263</a></p>\n<p>Points: 94</p>\n<p># Comments: 11</p>",
       "source": "Hacker News: Front Page",
-      "published": "Thu, 31 Dec 2026 01:14:32 +0000",
-      "summary": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit\n<p>Article URL: <a href=\"https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\">https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</a></"
+      "published": "Thu, 31 Dec 2026 11:11:00 +0000",
+      "summary": "I just stole $960 from the lemmy.1095.me spambots\n<p>Article URL: <a href=\"https://fedia.io/m/fediverse@lemmy.world/t/4716636\">https://fedia.io/m/fediverse@lemmy.world/t/4716636</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51131263\">https://news.ycombinator.com/item?id=5113"
     },
     {
-      "title": "How to install Anubis on SteamOS",
-      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "raw_summary": "<p>Article URL: <a href=\"https://xeiaso.net/blog/2026/anubis-steam-deck/\">https://xeiaso.net/blog/2026/anubis-steam-deck/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125868\">https://news.ycombinator.com/item?id=51125868</a></p>\n<p>Points: 73</p>\n<p># Comments: 33</p>",
+      "title": "Tell HN: Happy New Year",
+      "link": "https://news.ycombinator.com/item?id=51130763",
+      "raw_summary": "<p>from sympy import nextprime<p>print(nextprime(2017))</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130763\">https://news.ycombinator.com/item?id=51130763</a></p>\n<p>Points: 252</p>\n<p># Comments: 89</p>",
       "source": "Hacker News: Front Page",
-      "published": "Wed, 30 Dec 2026 23:00:52 +0000",
-      "summary": "How to install Anubis on SteamOS\n<p>Article URL: <a href=\"https://xeiaso.net/blog/2026/anubis-steam-deck/\">https://xeiaso.net/blog/2026/anubis-steam-deck/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125868\">https://news.ycombinator.com/item?id=51125868</a></p>\n<p>Points:"
+      "published": "Thu, 31 Dec 2026 10:11:24 +0000",
+      "summary": "Tell HN: Happy New Year\n<p>from sympy import nextprime<p>print(nextprime(2017))</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130763\">https://news.ycombinator.com/item?id=51130763</a></p>\n<p>Points: 252</p>\n<p># Comments: 89</p>"
     },
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "link": "https://csrc.nist.gov/projects/crypto-transitions",
-      "raw_summary": "<p>Article URL: <a href=\"https://csrc.nist.gov/projects/crypto-transitions\">https://csrc.nist.gov/projects/crypto-transitions</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125724\">https://news.ycombinator.com/item?id=51125724</a></p>\n<p>Points: 407</p>\n<p># Comments: 250</p>",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "link": "https://news.ycombinator.com/item?id=51130664",
+      "raw_summary": "<p>Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.<p>Yes, the date has been sitting on the pricing page for months, so technically we were warned. Same model, same code, same answers, twice the bill. Gemini 4 Carbon and Argon got the same treatment on December 1, so at least it's consistent.<p>Flash-Lite is spared, for now.<p>https://ai.google.dev/gemini-api/docs/pricing<p>Happy New Year.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130664\">https://news.ycombinator.com/item?id=51130664</a></p>\n<p>Points: 28</p>\n<p># Comments: 11</p>",
       "source": "Hacker News: Front Page",
-      "published": "Wed, 30 Dec 2026 22:47:32 +0000",
-      "summary": "NIST – Cryptographic Algorithm Transitions\n<p>Article URL: <a href=\"https://csrc.nist.gov/projects/crypto-transitions\">https://csrc.nist.gov/projects/crypto-transitions</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125724\">https://news.ycombinator.com/item?id=51125724</a><"
+      "published": "Thu, 31 Dec 2026 09:58:59 +0000",
+      "summary": "2027 inflation comes early: Gemini Flash API prices double Jan 1\n<p>Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M to"
     },
     {
-      "title": "Running Windows NT on a PlayStation 2",
-      "link": "https://rgsilva.com/blog/ps2-nt/",
-      "raw_summary": "<p>Article URL: <a href=\"https://rgsilva.com/blog/ps2-nt/\">https://rgsilva.com/blog/ps2-nt/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125610\">https://news.ycombinator.com/item?id=51125610</a></p>\n<p>Points: 61</p>\n<p># Comments: 39</p>",
+      "title": "ARTEX attacks and how to stop them",
+      "link": "https://stopartex.com/ttps",
+      "raw_summary": "<p>Article URL: <a href=\"https://stopartex.com/ttps\">https://stopartex.com/ttps</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130541\">https://news.ycombinator.com/item?id=51130541</a></p>\n<p>Points: 63</p>\n<p># Comments: 47</p>",
       "source": "Hacker News: Front Page",
-      "published": "Wed, 30 Dec 2026 22:37:27 +0000",
-      "summary": "Running Windows NT on a PlayStation 2\n<p>Article URL: <a href=\"https://rgsilva.com/blog/ps2-nt/\">https://rgsilva.com/blog/ps2-nt/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125610\">https://news.ycombinator.com/item?id=51125610</a></p>\n<p>Points: 61</p>\n<p># Comments: 39"
+      "published": "Thu, 31 Dec 2026 09:42:04 +0000",
+      "summary": "ARTEX attacks and how to stop them\n<p>Article URL: <a href=\"https://stopartex.com/ttps\">https://stopartex.com/ttps</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130541\">https://news.ycombinator.com/item?id=51130541</a></p>\n<p>Points: 63</p>\n<p># Comments: 47</p>"
     },
     {
       "title": "Is Kalshi stacked against the little guy?",
@@ -163,6 +163,22 @@
       "summary": "How to get the AI pop-ups in your Google Docs to go away\nHere's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
     },
     {
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "raw_summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "source": "Ars Technica",
+      "published": "Thu, 31 Dec 2026 13:00:55 +0000",
+      "summary": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread\nMisidentified as fungus, humans apparently prepared them and stored them in the soil."
+    },
+    {
+      "title": "The best cars Ars Technica drove in 2026",
+      "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "raw_summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "source": "Ars Technica",
+      "published": "Thu, 31 Dec 2026 12:00:03 +0000",
+      "summary": "The best cars Ars Technica drove in 2026\nHere are the vehicles that pushed our buttons this year—in a good way."
+    },
+    {
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
       "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
       "raw_summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
@@ -187,100 +203,100 @@
       "summary": "Customers paid the price for smart gadget companies’ growing pains in 2026\nOp-ed: A fridge should keep food cold, even without the latest software."
     },
     {
-      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-      "raw_summary": "One court after another rejects claim that sports event contracts aren't gambling.",
-      "source": "Ars Technica",
-      "published": "Wed, 30 Dec 2026 12:00:04 +0000",
-      "summary": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.\nOne court after another rejects claim that sports event contracts aren't gambling."
-    },
-    {
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-      "raw_summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-      "source": "Ars Technica",
-      "published": "Tue, 29 Dec 2026 20:41:40 +0000",
-      "summary": "Politics overrules personal experience: partisanship and antidepressants\nReading people info on RFK Jr.'s statements makes an existing polarization worse."
-    },
-    {
-      "title": "What next for India’s ‘cockroach’ youth movement",
-      "link": "https://www.ft.com/content/b5c1d1d2-7450-458d-aa72-41bcde38517c?syn-25a6b1a6=1",
-      "raw_summary": "Many wonder whether Gen Z students can capitalise on their summer success and transform into a force for change",
+      "title": "My top 10 investing ‘duhs’ of 2026",
+      "link": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
+      "raw_summary": "Always obvious in retrospect, these universal notes to self are still good to remember",
       "source": "World",
-      "published": "Thu, 31 Dec 2026 00:11:17 GMT",
-      "summary": "What next for India’s ‘cockroach’ youth movement\nMany wonder whether Gen Z students can capitalise on their summer success and transform into a force for change"
+      "published": "Thu, 31 Dec 2026 13:00:07 GMT",
+      "summary": "My top 10 investing ‘duhs’ of 2026\nAlways obvious in retrospect, these universal notes to self are still good to remember"
     },
     {
-      "title": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
-      "link": "https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1",
-      "raw_summary": "Quota cuts to try to shore up prices risk hitting investors that have spent billions on processing facilities",
+      "title": "What horses, rubber and engineers taught China about supply chains",
+      "link": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1",
+      "raw_summary": "The Mongols, the British empire and the Soviet Union historically tried to weaponise exports to China with varying degrees of success",
       "source": "World",
-      "published": "Thu, 31 Dec 2026 00:09:21 GMT",
-      "summary": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs\nQuota cuts to try to shore up prices risk hitting investors that have spent billions on processing facilities"
+      "published": "Thu, 31 Dec 2026 13:00:07 GMT",
+      "summary": "What horses, rubber and engineers taught China about supply chains\nThe Mongols, the British empire and the Soviet Union historically tried to weaponise exports to China with varying degrees of success"
     },
     {
-      "title": "Head of ONS and Lloyds chief executive receive New Year honours",
-      "link": "https://www.ft.com/content/842a22c9-5f6c-45b8-bfcf-2c13a722943b?syn-25a6b1a6=1",
-      "raw_summary": "Ministry of Defence’s top civil servant also among the business and political figures recognised",
+      "title": "Energy bills forecast to drop by just 1% in spring after big rise in January",
+      "link": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+      "raw_summary": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
       "source": "World",
-      "published": "Wed, 30 Dec 2026 22:30:07 GMT",
-      "summary": "Head of ONS and Lloyds chief executive receive New Year honours\nMinistry of Defence’s top civil servant also among the business and political figures recognised"
+      "published": "Thu, 31 Dec 2026 12:09:40 GMT",
+      "summary": "Energy bills forecast to drop by just 1% in spring after big rise in January\nEstimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs"
     },
     {
-      "title": "US urges companies to accelerate efforts to upgrade encryption",
-      "link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
-      "raw_summary": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
+      "title": "Oil rises as Trump considers new strikes on Iran",
+      "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "raw_summary": "US president is weighing military action but has yet to make a final decision",
       "source": "World",
-      "published": "Wed, 30 Dec 2026 22:27:46 GMT",
-      "summary": "US urges companies to accelerate efforts to upgrade encryption\nLatest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security"
+      "published": "Thu, 31 Dec 2026 12:02:30 GMT",
+      "summary": "Oil rises as Trump considers new strikes on Iran\nUS president is weighing military action but has yet to make a final decision"
     },
     {
-      "title": "US stocks slip after Fed minutes hint at further rate rises",
-      "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
-      "raw_summary": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+      "title": "Channel this dinosaur if you want to compete with China and the US",
+      "link": "https://www.ft.com/content/43aac8aa-5227-409d-9124-b66bc454865e?syn-25a6b1a6=1",
+      "raw_summary": "The Ankylosaurus was a large, heavily armoured herbivore that T Rex did not generally pick fights with",
       "source": "World",
-      "published": "Wed, 30 Dec 2026 21:14:13 GMT",
-      "summary": "US stocks slip after Fed minutes hint at further rate rises\nTech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading"
+      "published": "Thu, 31 Dec 2026 11:00:07 GMT",
+      "summary": "Channel this dinosaur if you want to compete with China and the US\nThe Ankylosaurus was a large, heavily armoured herbivore that T Rex did not generally pick fights with"
     },
     {
-      "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-      "raw_summary": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy fueled an extraordinary reversal for precious metals.",
+      "title": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week",
+      "raw_summary": "Applications for US unemployment benefits remained near historic lows last week as disruptions to state unemployment insurance systems following cyberattacks continued to prevent some workers from filing.",
       "source": "Bloomberg Markets",
-      "published": "Thu, 31 Dec 2026 00:22:11 GMT",
-      "summary": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite\nGold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy fueled an extraordinary reversal"
+      "published": "Thu, 31 Dec 2026 13:33:06 GMT",
+      "summary": "US Initial Jobless Claims Muted at 188,000 in Christmas Week\nApplications for US unemployment benefits remained near historic lows last week as disruptions to state unemployment insurance systems following cyberattacks continued to prevent some workers from filing."
     },
     {
-      "title": "Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-      "raw_summary": "Crude oil jumped on reports that President Donald Trump is weighing renewed military strikes on Iran, raising geopolitical tensions. Copper and other metals climbed after the US announced new import tariffs.",
-      "source": "Bloomberg Markets",
-      "published": "Wed, 30 Dec 2026 22:16:28 GMT",
-      "summary": "Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap\nCrude oil jumped on reports that President Donald Trump is weighing renewed military strikes on Iran, raising geopolitical tensions. Copper and other metals climbed after the US announced new import tariffs."
-    },
-    {
-      "title": "Oil Braces for 2027 Surplus as Year Ends on Fresh Iran Threats",
+      "title": "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk",
       "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
-      "raw_summary": "Oil is closing out 2026 with a jolt, as prices were lifted on the last day of trading by a report the US may resume attacks on Iran, leaving the market to brace for a new year that promises both tumult and oversupply.",
+      "raw_summary": "Oil is closing out 2026 with a jolt, as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market to brace for a new year that promises both tumult and oversupply.",
       "source": "Bloomberg Markets",
       "published": "Wed, 30 Dec 2026 23:01:59 GMT",
-      "summary": "Oil Braces for 2027 Surplus as Year Ends on Fresh Iran Threats\nOil is closing out 2026 with a jolt, as prices were lifted on the last day of trading by a report the US may resume attacks on Iran, leaving the market to brace for a new year that promises both tumult and oversupply."
+      "summary": "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk\nOil is closing out 2026 with a jolt, as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market to brace for a new year that promises both tumult and oversupply."
     },
     {
-      "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
-      "raw_summary": "Copper surged after the US announced it will impose a 15% tariff on imports of the refined metal from Jan. 1.",
+      "title": "Markets Could Be Fighting the Fed in Early 2027, NewEdge Wealth’s Dawson Says",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-31/markets-could-be-fighting-the-fed-in-early-2027-dawson-video",
+      "raw_summary": "Cameron Dawson, chief investment officer at NewEdge Wealth, makes the argument that “we have not quite seen peak Fed hawkishness yet,” as she offers her market outlook for the new year. She speaks on Bloomberg Television. (Source: Bloomberg)",
       "source": "Bloomberg Markets",
-      "published": "Thu, 31 Dec 2026 02:52:22 GMT",
-      "summary": "Copper Spikes After US Announces Tariffs on Imports of the Metal\nCopper surged after the US announced it will impose a 15% tariff on imports of the refined metal from Jan. 1."
+      "published": "Thu, 31 Dec 2026 12:01:49 GMT",
+      "summary": "Markets Could Be Fighting the Fed in Early 2027, NewEdge Wealth’s Dawson Says\nCameron Dawson, chief investment officer at NewEdge Wealth, makes the argument that “we have not quite seen peak Fed hawkishness yet,” as she offers her market outlook for the new year. She speaks on Bloomberg Television. "
     },
     {
-      "title": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand",
-      "raw_summary": "Despite the recent slide, the rupee remains Asia’s best-performing currency this quarter.",
+      "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+      "raw_summary": "Stocks and Treasuries fell as crude oil jumped on the last day of the year, with an array of risks clouding the outlook for 2027, including the prospect of escalating tensions in the Middle East, new US tariffs and Federal Reserve interest-rate hikes.",
       "source": "Bloomberg Markets",
-      "published": "Thu, 31 Dec 2026 02:33:37 GMT",
-      "summary": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand\nDespite the recent slide, the rupee remains Asia’s best-performing currency this quarter."
+      "published": "Wed, 30 Dec 2026 22:16:28 GMT",
+      "summary": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap\nStocks and Treasuries fell as crude oil jumped on the last day of the year, with an array of risks clouding the outlook for 2027, including the prospect of escalating tensions in the Middle East, new US tariffs and Federal Reserve inter"
+    },
+    {
+      "title": "Sugar Set for Best Year Since 2021 on El Niño-Linked Bad Weather",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/sugar-set-for-best-year-since-2021-on-el-nino-linked-bad-weather",
+      "raw_summary": "Sugar futures are set for their biggest annual gains since 2021 as El Niño-linked adverse weather hurt production in key growing regions.",
+      "source": "Bloomberg Markets",
+      "published": "Thu, 31 Dec 2026 13:14:20 GMT",
+      "summary": "Sugar Set for Best Year Since 2021 on El Niño-Linked Bad Weather\nSugar futures are set for their biggest annual gains since 2021 as El Niño-linked adverse weather hurt production in key growing regions."
+    },
+    {
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "raw_summary": "",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published": "Thu, 31 Dec 2026 07:29:15 +0000",
+      "summary": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out\n"
+    },
+    {
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "raw_summary": "",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published": "Thu, 31 Dec 2026 04:39:51 +0000",
+      "summary": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show\n"
     },
     {
       "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
@@ -305,22 +321,6 @@
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "published": "Wed, 30 Dec 2026 16:47:55 +0000",
       "summary": "New York says new stablecoin regime meets GENIUS Act standards\n"
-    },
-    {
-      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-      "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-      "raw_summary": "",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Wed, 30 Dec 2026 15:11:40 +0000",
-      "summary": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds\n"
-    },
-    {
-      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
-      "raw_summary": "",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "published": "Wed, 30 Dec 2026 15:00:53 +0000",
-      "summary": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026\n"
     }
   ]
 }
